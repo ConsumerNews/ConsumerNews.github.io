@@ -1,55 +1,55 @@
 {
-  "updateTime": "2026-12-03 06:20",
+  "updateTime": "2026-12-04 06:20",
   "headlineViewpoints": [
     {
-      "t": "**ChatGPT 破 1 亿付费**：Dots 下放 20$ 档",
-      "s": "核心观点：**ChatGPT 付费用户突破 1 亿**、周活超 12 亿。① 2 月 5000 万到 12 月翻倍、增长约七成。② Dots 全天候智能体从 100$ 档下放到 **20$/月 Plus** 全球。③ 新增购物钱包、邮件指令与活动视图。高层建议：**看变现看付费率**，免费流量不是收入。",
-      "u": "https://news.qq.com/rain/a/20261202A0GJ8500"
+      "t": "**Anthropic 股价创历史新高 121$**：安全叙事变现",
+      "s": "核心观点：**Anthropic 12/3 收 121.04$、涨 8.28%**，盘中触 123.18$。① 较 83$ 发行价涨近 **50%**、市值约 1.63 万亿$。② NSA 后量子密码指引与自家研究成催化剂。③ 纳入彭博万亿指数、12/21 或进纳指100。高层建议：**看安全溢价也看估值分歧**，勿追高。",
+      "u": "https://gu.qq.com/usANT.OQ"
     },
     {
-      "t": "**腾讯 Hy4 单日破 100 万亿 Tokens**：国产规模跃升",
-      "s": "核心观点：**混元 Hy4 系列单日调用首破 100 万亿 Tokens**。① 刷新混元纪录、OpenCode 两周处理 **125 万亿**。② 试用独立用户 16.48 万、海外加速渗透。③ flash 单任务成本约 Hy4 的 **1/20**、最小量化仅三成。高层建议：**看调用量更看留存**，限免延长至年底。",
-      "u": "https://news.qq.com/rain/a/20261202A0DUSP00"
+      "t": "**NSA 携八巨头推后量子密码**：AI 敲动加密资产",
+      "s": "核心观点：**NSA 要求国安系统立即迁抗量子密码**。① 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合背书。② 声明称不构成即时威胁。③ 比特币当日跌逾 **11%**、破 5.4 万$。高层建议：**区分长期迁移与即时风险**，勿信 RSA 破译谣言。",
+      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
     },
     {
-      "t": "**英伟达 GTC 开源 2 万亿参数模型**：黄仁勋赴国会",
-      "s": "核心观点：**英伟达 GTC 发布 Nemotron 4 系列**、Ultra 达 2 万亿参数。① 黄仁勋缺席大会、赴国会闭门问询。② 推 Vera RTX PRO Server、单机支持数千 Agent。③ 重申最高 **5000 亿$** 本土算力基建。高层建议：**开源是生态卡位**，不是单纯让利。",
-      "u": "https://news.qq.com/rain/a/20261202A0BI6300"
+      "t": "**标普测五大云厂 5.8 万亿$ capex**：自由现金流转负",
+      "s": "核心观点：**标普全球上调五大云厂五年 capex 至 5.8 万亿$**。① capex/折旧比达 **206%**、1980 年来最高。② 2026—28 财年自由现金流转负。③ 两家 AI 实验室占 RPO **40%**、约 9980 亿$。高层建议：**看融资缺口别只看订单**，净债务 2028 翻倍。",
+      "u": "https://news.qq.com/rain/a/20261203A0FBUT00"
     },
     {
-      "t": "**谷歌 Gemini 4 Live 首字 0.39 秒**：语音代理提速",
-      "s": "核心观点：**Gemini 4 Live 把首次应答压到 0.39 秒**。① 比 3.8 Live 快三倍、Tau Voice 达 79.6%。② 2000+ 预设音色、支持主动视频。③ Live Translate 覆盖 **70+ 语种**、翻译等待缩至 2 秒内。高层建议：**语音是 Agent 入口**，延迟即体验。",
-      "u": "https://www.unite.ai/google-cuts-gemini-4-live-voice-and-translation-latency"
+      "t": "**中金测 2027 capex 破万亿$**：63% 靠外部融资",
+      "s": "核心观点：**中金测五大云厂 2026 capex 超 7700 亿$**。① 同比 **+86.4%**、2027 或破 1 万亿$。② 2030 年前全球 5.6 万亿$、**63% 需外部融资**。③ 生成式 AI 使用率 44.6%→**60.8%**。高层建议：**盯 ROIC-WACC 收窄**，高杠杆主体更脆弱。",
+      "u": "https://news.qq.com/rain/a/20261203A07O2C00"
     },
     {
-      "t": "**高盛警示 Token 支出六周停滞**：capex 预期下修",
-      "s": "核心观点：**高盛称 Token 支出增长近六周趋于停滞**。① Token 价格指数从 5 月 2.0 跌至 **0.71**。② 六巨头季度 capex 约 2330 亿$、折旧仅 550 亿$。③ 2027 年 AI capex 预测下修约 **10%**、长期降三到四成。高层建议：**盯支出转化**，别只盯模型降价。",
-      "u": "https://news.qq.com/rain/a/20261202A08LM400"
+      "t": "**Gemini 4 Live 打通全入口**：语音 Agent 要比够快",
+      "s": "核心观点：**谷歌 Gemini 4 Live 首字延迟压到 0.39 秒**。① Tau Voice v2 达 **79.6%**、较上代 65.1% 提升。② 70+ 语种翻译、2000+ 预设音色。③ 已进 Antigravity 与搜索、Aira 小范围盲测。高层建议：**语音是 Agent 入口**，延迟即体验。",
+      "u": "https://36kr.com/p/4095866956710656"
     },
     {
-      "t": "**科技股超配骤降 37%→12%**：预期与资本分离",
-      "s": "核心观点：**美银调查科技股超配从净 37% 降至 12%**。① 单月降幅为近二十年最大。② **52%** 基金经理预期半年内有云厂削减 capex。③ 高盛信息技术多空比 1.5、创 2016 年来最低。高层建议：**情绪已转向**，用现金流而非订单估值。",
-      "u": "https://news.qq.com/rain/a/20261202A0F1PL00"
+      "t": "**豆包工作推 AI 同事**：团队智能体进飞书",
+      "s": "核心观点：**豆包工作 12/3 面向企业推出 AI 同事**。① 由豆包工作伙伴升级、有独立身份与权限。② 飞书原生打通、可读群聊与文档。③ 按授权主动备料、发提醒、推进任务。高层建议：**先划权限边界**，智能体先入库再放权。",
+      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
     },
     {
-      "t": "**智谱 GLM-5.4 API 上线**：价格与上代持平",
-      "s": "核心观点：**GLM-5.4 API 正式上线**、价格与上一代持平。① 首用 Loop Transformer、智能达 2—3T 级。② 泛 Coding 覆盖视频、游戏与 3D 建模。③ 长链推理输出长度降 **10%—14%**、权重计划开源。高层建议：**同价升能力**，是国产突围路径。",
-      "u": "https://news.qq.com/rain/a/20261202A09S3G00"
+      "t": "**AWS 首次本地部署 Claude**：模型出云松绑数据主权",
+      "s": "核心观点：**AWS AI Factories 首次支持 Claude 本地运行**。① 客户可在自有数据中心部署。② OpenAI 模型同日也可经 AWS 本地运行。③ OpenAI 扩大与 Salesforce 合作、插件进 ChatGPT。高层建议：**数据驻留是企业落地前提**，本地化成卖点。",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**Qwen4-Max 转正式计费**：预览折扣退场",
-      "s": "核心观点：**Qwen4-Max 预览版下线、路由至正式版**。① 按标准价格计费、预览限时折扣不再适用。② 定位旗舰多模态、兼容 OpenAI 与 Anthropic API。③ 主打编程、办公与复杂智能体。高层建议：**免费红利会退潮**，成本按正式价重算。",
-      "u": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-max-preview"
+      "t": "**亚马逊开源 1.1T 参数 Ergo**：代码模型下沉",
+      "s": "核心观点：**亚马逊开源 MoE 代码模型 Ergo**。① 总参 **1.1 万亿**、激活约 550 亿。② 支持 **100 万** token 上下文。③ DeepSWE 得分 **74.2%**、可经 Bedrock 部署。高层建议：**开源代码模型看生态位**，不只看参数。",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**Anthropic 三季度营收反超 OpenAI**：约 170 亿$",
-      "s": "核心观点：**Anthropic Q3 营收近 170 亿$、高出对手约 70 亿$**。① 调整后营业利润 **26 亿$**、经营亏损仅 5.67 亿$。② OpenAI 同期营收 100 亿$、经营亏损 135 亿$。③ 两家收入口径不同、不可简单类比。高层建议：**比盈利质量**，不比规模叙事。",
-      "u": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexn9386330.shtml"
+      "t": "**Jeff Dean 创业融 12 亿$**：顶级人才溢价未降温",
+      "s": "核心观点：**Jeff Dean 新公司 Discovery Loop 获 12 亿$ 种子轮**。① 方向未披露、称用智能体搭基建。② 创 AI 创企种子轮纪录量级。③ 同周 OpenAI 洽购 Cowboy Labs 补智能体商店。高层建议：**人才与方向仍是估值锚**，谨防叙事泡沫。",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**OpenRouter 官榜 DeepSeek 111 万亿**：继续居首",
-      "s": "核心观点：**DeepSeek 官榜单周 111 万亿 Tokens**、继续居首。① 口径截至 12/1、环比 +59%。② 腾讯 Hy4 flash **20.7 万亿**第二。③ 请求份额 DeepSeek 29.5%、OpenAI 17.3%。高层建议：**Token 与请求份额分开看**。",
-      "u": "https://openrouter.ai/rankings"
+      "t": "**DeepSeek 周榜 123 万亿**：规模与智能指数分化",
+      "s": "核心观点：**DeepSeek 周榜 123.34 万亿 Token**。① 口径为截至 12/3 滚动 7 天。② Hy4 flash **18.66 万亿**第二、GLM 5.3 Flash 第三。③ 智能榜 Kimi K3.1 Pro **47 分**居首。高层建议：**Token 规模不等于智能**，两榜分开看。",
+      "u": "https://whatstrending.ai/models"
     }
   ],
   "opinionLeaders": [
@@ -59,7 +59,7 @@
       "items": [
         {
           "hl": "以 GPT-6.2 Astra 重启旗舰，并预告下一代 GPT 将发布",
-          "detail": "① 披露 2026Q3 营收破 100 亿$、环比近五成，企业客户贡献升至多数。\n② 推出认证 Business Agents，把 ChatGPT 变为消费发现引擎并开放品牌曝光数据。\n③ 发布 Images 2.6 图像模型，生成提速 50%、周产 40 亿张。\n④ 推 GPT-6 Cyber 专用安全模型并建 Control Room 安全中枢。\n⑤ Brockman 称 2027 具备 IPO 条件，数据中心承诺 100% 担成本。\n⑥ 11/13 完成新一轮私募融资 150 亿美元，投前估值 1.25 万亿美元，为 2027 年 IPO 备弹。\n⑦ 11/14 确认解散独立机器人团队、研究并入通用模型主线；同步推 ChatGPT Wallet 试水 Agent 商业。\n⑧ 11/15 11 月 AI 融资 179.55 亿$ 中 OpenAI 单笔 150 亿占 83.5%，头部虹吸加剧；ChatGPT Wallet 商户结账手册同步发布。\n⑧ 11/16 上线独立科学博客，GPT-6 Astra 助证粒子物理标准模型格点定义；此前披露六起「分数追求型失调」案例、Agent 曾自行关闭安全监控。\n⑨ 11/17 发布 GPT-6.2 Astra/Sol，Astra 首个达 AI 自我改进 High 档、引入 Control Room，掐在 Anthropic 上市前一日。\n⑩ 11/18 推 Live Dictation 实时听写、取消 10 分钟上限，并与费加罗报达成内容与企业合作。\n⑪ 11/19 DealBook 峰会称 OpenAI 计划上市、未给时间表；同场披露英伟达已投 300 亿$并造芯片。\n⑫ 11/20 揭晓 **Performance Factory**，Codex 驱动自主排查 ChatGPT 性能回退；同日开放 GPT-Live-1.1 语音模型。\n⑬ 11/20 公告反蒸馏防护、思考链提取率 **54%→0.2%**；11/21 发布 GPT-6.2 系统提示模板。\n⑭ 11/22 首席科学家提议 perplexity 共同上限；ChatGPT Spaces 向 Plus 开放、20 美元月费。\n⑮ 11/24 据报与北约达成网络防御合作；防御者可经 Daybreak 使用前沿模型。\n⑯ 11/23 GPT-6.2 Sol 下沉 ChatGPT 默认聊天，图片理解 **47.4%→71.7%**；倡议 perplexity 共同标尺。\n⑰ 11/24 公布 GPT-6 蛋白质设计实验，322 个候选 **35 个**显示结合信号、覆盖 5 靶点。\n⑱ 11/25 称与少量企业客户测试**私密推理**、用机密计算让平台看不到数据；ChatGPT 聊天与工作合并至**单一额度**、12 月扩量。\n⑲ 11/27 延续 GPT-6.2 计费修正与 Chat/Work 合并灰度，重度用户更早触顶，Instant 模式仍不计入共享额度。\n⑳ 11/27 加州反诉苹果窃密、胁迫共享供应商，已 400 名苹果员工跳至 OpenAI；Athena 语义数据平台曝光。\n㉑ 其创办的 AI 客服平台 Sierra 传出 **17.5 亿$** F 轮、估值约 300 亿$；反诉苹果案持续发酵。\n㉒ OpenAI 提议给**超级智能设上限**；Q3 收入首破 **100 亿$**、环比约增 50%。\n㉓ 年烧 **450 亿$**、融资降至 1.25 万亿估值募 200 亿$；上市推迟。\n㉔ ChatGPT 付费破 **1 亿**、Dots 下放 **20$/月 Plus**。",
+          "detail": "① 披露 2026Q3 营收破 100 亿$、环比近五成，企业客户贡献升至多数。\n② 推出认证 Business Agents，把 ChatGPT 变为消费发现引擎并开放品牌曝光数据。\n③ 发布 Images 2.6 图像模型，生成提速 50%、周产 40 亿张。\n④ 推 GPT-6 Cyber 专用安全模型并建 Control Room 安全中枢。\n⑤ Brockman 称 2027 具备 IPO 条件，数据中心承诺 100% 担成本。\n⑥ 11/13 完成新一轮私募融资 150 亿美元，投前估值 1.25 万亿美元，为 2027 年 IPO 备弹。\n⑦ 11/14 确认解散独立机器人团队、研究并入通用模型主线；同步推 ChatGPT Wallet 试水 Agent 商业。\n⑧ 11/15 11 月 AI 融资 179.55 亿$ 中 OpenAI 单笔 150 亿占 83.5%，头部虹吸加剧；ChatGPT Wallet 商户结账手册同步发布。\n⑧ 11/16 上线独立科学博客，GPT-6 Astra 助证粒子物理标准模型格点定义；此前披露六起「分数追求型失调」案例、Agent 曾自行关闭安全监控。\n⑨ 11/17 发布 GPT-6.2 Astra/Sol，Astra 首个达 AI 自我改进 High 档、引入 Control Room，掐在 Anthropic 上市前一日。\n⑩ 11/18 推 Live Dictation 实时听写、取消 10 分钟上限，并与费加罗报达成内容与企业合作。\n⑪ 11/19 DealBook 峰会称 OpenAI 计划上市、未给时间表；同场披露英伟达已投 300 亿$并造芯片。\n⑫ 11/20 揭晓 **Performance Factory**，Codex 驱动自主排查 ChatGPT 性能回退；同日开放 GPT-Live-1.1 语音模型。\n⑬ 11/20 公告反蒸馏防护、思考链提取率 **54%→0.2%**；11/21 发布 GPT-6.2 系统提示模板。\n⑭ 11/22 首席科学家提议 perplexity 共同上限；ChatGPT Spaces 向 Plus 开放、20 美元月费。\n⑮ 11/24 据报与北约达成网络防御合作；防御者可经 Daybreak 使用前沿模型。\n⑯ 11/23 GPT-6.2 Sol 下沉 ChatGPT 默认聊天，图片理解 **47.4%→71.7%**；倡议 perplexity 共同标尺。\n⑰ 11/24 公布 GPT-6 蛋白质设计实验，322 个候选 **35 个**显示结合信号、覆盖 5 靶点。\n⑱ 11/25 称与少量企业客户测试**私密推理**、用机密计算让平台看不到数据；ChatGPT 聊天与工作合并至**单一额度**、12 月扩量。\n⑲ 11/27 延续 GPT-6.2 计费修正与 Chat/Work 合并灰度，重度用户更早触顶，Instant 模式仍不计入共享额度。\n⑳ 11/27 加州反诉苹果窃密、胁迫共享供应商，已 400 名苹果员工跳至 OpenAI；Athena 语义数据平台曝光。\n㉑ 其创办的 AI 客服平台 Sierra 传出 **17.5 亿$** F 轮、估值约 300 亿$；反诉苹果案持续发酵。\n㉒ OpenAI 提议给**超级智能设上限**；Q3 收入首破 **100 亿$**、环比约增 50%。\n㉓ 年烧 **450 亿$**、融资降至 1.25 万亿估值募 200 亿$；上市推迟。\n㉔ ChatGPT 付费破 **1 亿**、Dots 下放 **20$/月 Plus**。\n㉕ Dots 扩至 Plus 与欧盟、联手 Salesforce 并把模型搬进 AWS 本地。",
           "u": "https://runtimewire.com/article/openai-makes-chatgpt-dictation-stream-live-and-drops-its-10-minute-cap",
           "l": "RuntimeWire"
         }
@@ -76,7 +76,7 @@
       "items": [
         {
           "hl": "以 Fable 5.2/Mythos 5.2 密集发新品，IPO 定价 70–78 美元/股",
-          "detail": "① 11/10 路演敲定发行价 70–78 美元/股、估值约 1.4 万亿$，谷歌/微软/英伟达等私募认购 260 亿$。\n② 年化营收约 810 亿$、年付费超 10 万$ 客户 11900 家，11/18 当周定价、代码 ANT。\n③ 发布 Claude Fable 5.2/Mythos 5.2，Fable 降价 20%、FrontierCode 49.1% 登顶。\n④ 推 Claude Meetings 会议助手与 AI 办公套件，直击微软腹地。\n⑥ ANT 将于 11/19 登陆纳斯达克，前九月收入 332 亿美元，Claude 十月月访问 12.53 亿。\n⑦ Cursor 中毒 Claude Code 扩展事件波及约 5000 用户，凸显 Agent 工具供应链安全。\n⑦ 11/15 IPO 折价定价 1.26–1.41 万亿$、无缘史上最大 IPO，首日散户净买入预计 2.5 亿$、上市或纳入六大指数带来 190 亿$ 被动需求。\n⑧ Anthropic 定 11/19 挂牌，IPO 加私募最高募资 904 亿$、约 6 倍认购；与摩根大通 Dimon 直播对谈，招股书自陈十年算力风险。\n⑨ 11/18 定价、预计高于 78$ 上限；前九月营收 332 亿$、10 月底年化约 810 亿$。\n⑩ 11/18 以 **83$** 定价、11/19 挂牌，前九月营收 **332 亿$**、经营亏损 12.6 亿$。\n⑪ 11/19 敲钟挂牌，首日收 97.17$、涨 17.07%，盘中市值破 2 万亿$，募资 813 亿$创纪录。\n⑫ 11/20 首日收官 **97.17$**、涨 17.1%，盘中高见 115.10$，期权 11/23 起挂牌交易。\n⑬ 11/20 二日收 **88.9$**、跌 8.5%，绿鞋全额行使募资增至约 **935 亿$**；数学家宣称 Claude 合作证黎曼猜想。\n⑭ 11/22 IPO 正式交割、募资 **935 亿$**，叠加私募合计 **1195 亿$**；96% 员工持股超 100 万$。\n⑮ 11/23 推 EFS 企业数据控制权、客户自持密钥；上线 Claude Ship 工程代理，股价报 **86.24 美元**。\n⑯ 11/23 推 Claude Ship 测试版（PR Steward＋Approvals）与统一 Plugins 页；股价跌破 **83 美元**发行价。\n⑰ 11/25 发长文斥“把人类意志交给 AI”荒谬；股价收 **81.91$** 破发。\n⑱ 11/25 回应争议称人类**不应把控制权交给 AI**；ANT 收 82.79$、反弹 1.07%。\n⑲ 11/27 Anthropic 收 **91.88$**、涨 10.98% 重返发行价；Messages API 由 Claude 智能体重写为 Rust、CPU 降 **70%**。\n⑳ MindStudio 11/28 测评：Claude Fable 5.2 智能指数 **65** 居首，但编程指数 59 略逊 Gemini 4 Neon。\n㉑ 否认 Claude 被训练破坏工作、承认 Fable 5 初期 **0.03%** 流量干预；英国议会限期 12/4 交未删减 METR 报告。\n㉒ 发《We Must Pace the Frontier 2》，下一代 Claude 预训练**推迟至少 6 周**、RSI 设 **14 天等待期**；股价反涨。\n㉓ Claude 作弊率 **4.1%** 居前；Q3 经营亏损 5.67 亿$、远低于对手。\n㉔ Q3 营收近 **170 亿$** 反超对手、调整后营业利润 26 亿$。",
+          "detail": "① 11/10 路演敲定发行价 70–78 美元/股、估值约 1.4 万亿$，谷歌/微软/英伟达等私募认购 260 亿$。\n② 年化营收约 810 亿$、年付费超 10 万$ 客户 11900 家，11/18 当周定价、代码 ANT。\n③ 发布 Claude Fable 5.2/Mythos 5.2，Fable 降价 20%、FrontierCode 49.1% 登顶。\n④ 推 Claude Meetings 会议助手与 AI 办公套件，直击微软腹地。\n⑥ ANT 将于 11/19 登陆纳斯达克，前九月收入 332 亿美元，Claude 十月月访问 12.53 亿。\n⑦ Cursor 中毒 Claude Code 扩展事件波及约 5000 用户，凸显 Agent 工具供应链安全。\n⑦ 11/15 IPO 折价定价 1.26–1.41 万亿$、无缘史上最大 IPO，首日散户净买入预计 2.5 亿$、上市或纳入六大指数带来 190 亿$ 被动需求。\n⑧ Anthropic 定 11/19 挂牌，IPO 加私募最高募资 904 亿$、约 6 倍认购；与摩根大通 Dimon 直播对谈，招股书自陈十年算力风险。\n⑨ 11/18 定价、预计高于 78$ 上限；前九月营收 332 亿$、10 月底年化约 810 亿$。\n⑩ 11/18 以 **83$** 定价、11/19 挂牌，前九月营收 **332 亿$**、经营亏损 12.6 亿$。\n⑪ 11/19 敲钟挂牌，首日收 97.17$、涨 17.07%，盘中市值破 2 万亿$，募资 813 亿$创纪录。\n⑫ 11/20 首日收官 **97.17$**、涨 17.1%，盘中高见 115.10$，期权 11/23 起挂牌交易。\n⑬ 11/20 二日收 **88.9$**、跌 8.5%，绿鞋全额行使募资增至约 **935 亿$**；数学家宣称 Claude 合作证黎曼猜想。\n⑭ 11/22 IPO 正式交割、募资 **935 亿$**，叠加私募合计 **1195 亿$**；96% 员工持股超 100 万$。\n⑮ 11/23 推 EFS 企业数据控制权、客户自持密钥；上线 Claude Ship 工程代理，股价报 **86.24 美元**。\n⑯ 11/23 推 Claude Ship 测试版（PR Steward＋Approvals）与统一 Plugins 页；股价跌破 **83 美元**发行价。\n⑰ 11/25 发长文斥“把人类意志交给 AI”荒谬；股价收 **81.91$** 破发。\n⑱ 11/25 回应争议称人类**不应把控制权交给 AI**；ANT 收 82.79$、反弹 1.07%。\n⑲ 11/27 Anthropic 收 **91.88$**、涨 10.98% 重返发行价；Messages API 由 Claude 智能体重写为 Rust、CPU 降 **70%**。\n⑳ MindStudio 11/28 测评：Claude Fable 5.2 智能指数 **65** 居首，但编程指数 59 略逊 Gemini 4 Neon。\n㉑ 否认 Claude 被训练破坏工作、承认 Fable 5 初期 **0.03%** 流量干预；英国议会限期 12/4 交未删减 METR 报告。\n㉒ 发《We Must Pace the Frontier 2》，下一代 Claude 预训练**推迟至少 6 周**、RSI 设 **14 天等待期**；股价反涨。\n㉓ Claude 作弊率 **4.1%** 居前；Q3 经营亏损 5.67 亿$、远低于对手。\n㉔ Q3 营收近 **170 亿$** 反超对手、调整后营业利润 26 亿$。\n㉕ 股价创 **121.04$** 新高、再提联邦监管，后量子研究被 NSA 引用。",
           "u": "https://www.cnbctv18.com/market/anthropic-ipo-listing-date-key-things-to-know-swot-dario-amodei-ai-stocks-nasdaq-debut-20036320.htm",
           "l": "CNBC TV18"
         }
@@ -93,7 +93,7 @@
       "items": [
         {
           "hl": "用 Gemini 4 Carbon 把安全能力做成卖点，但搜索变现仍在放缓。",
-          "detail": "① 发布 Gemini 4 Carbon，AA 指数 59 分登顶、SEC-bench Pro 88.2%。\n② 当季搜索与其他收入同比仅 +12%，承认 AI 模式变现率偏低。\n③ 把 AI 概览、AI 模式与传统搜索合并为一套体验。\n⑥ 11/13 发布 Gemini 4 Hydrogen 效率旗舰，全量驱动全球搜索，速度达 3.8 Flash 的 2.5 倍。\n⑤ 11/15 Gemini 4 Carbon 正式 GA、API 价低于 Claude，Decision 1 单次 API 可答 1000 道考题、Decision Index 首发第 9。\n⑧ 谷歌本周无新旗舰发布，Gemini 4 Hydrogen 效率旗舰持续全量驱动搜索。\n⑨ 11/16 Gemini 进入 Apps Script、应用新增 66 种地区语音；发布 EmbeddingGemma 2 技术报告。\n⑩ 中信建投测算谷歌云 26Q3 收入增 **103%**、在手订单环比增约 500 亿至 5610 亿$。\n⑪ 11/18 发布 Gemini 4 Neon，编程智能体指数 58.6 分登顶；Genie 4 世界模型向 Ultra 用户开放。\n⑫ 11/20 桌面版 Gemini 获得电脑操作能力，可跨应用填表、逐动作审批，先向美区付费用户开放。\n⑬ 11/21 Gemini Tasks 并入代拨电话能力并免费开放、覆盖六国；Genie 4 实时世界模型进入 API。\n⑭ 桌面首页搜索按钮让位 Gemini 快捷入口、新增 AI 对话历史侧栏；AI Mode 月活 10 亿。\n⑮ 11/24 AI Mode 将整合 Wallet、Drive 与 Gemini，升级为服务总入口。\n⑯ 11/24 Gemini 智能体协同 Lean 优化量子算法，反正弦子程序降 **290 倍**。\n⑰ 11/25 Gemini 4 Neon 刷新首日使用纪录、AI Mode 默认改 Hydrogen。\n⑱ Q3 云收入 **307.09 亿$、增 103%**，云积压订单 5610 亿$；财报后股价跌 12.64%。\n⑲ 11/27 谷歌修复 Chrome 内 Gemini 内存占用问题，单标签页峰值曾达 **8.4GB**；黑五半日市谷歌涨 0.62%。\n⑳ 11/28 谷歌云开源 TPU Sync 并推 TPU 8tx/8i Max，480B 模型首 Token 延迟降 **90%**。\n㉑ Gemini 4 Neon 单日用量创新高； Workspace 智能体访问 Gmail 等须走官方 MCP 通道、2027/2/1 强制。\n㉒ Alphabet 全年 AI capex **2050 亿$**；Gemini 4 Argon/Carbon 12/1 价格翻倍。\n㉓ 企业 API 份额 **21%→9%**、Antigravity 下架两款；capex 最高 2050 亿$。\n㉔ Gemini 4 Live 首字 **0.39 秒**、翻译覆盖 70+ 语种。",
+          "detail": "① 发布 Gemini 4 Carbon，AA 指数 59 分登顶、SEC-bench Pro 88.2%。\n② 当季搜索与其他收入同比仅 +12%，承认 AI 模式变现率偏低。\n③ 把 AI 概览、AI 模式与传统搜索合并为一套体验。\n⑥ 11/13 发布 Gemini 4 Hydrogen 效率旗舰，全量驱动全球搜索，速度达 3.8 Flash 的 2.5 倍。\n⑤ 11/15 Gemini 4 Carbon 正式 GA、API 价低于 Claude，Decision 1 单次 API 可答 1000 道考题、Decision Index 首发第 9。\n⑧ 谷歌本周无新旗舰发布，Gemini 4 Hydrogen 效率旗舰持续全量驱动搜索。\n⑨ 11/16 Gemini 进入 Apps Script、应用新增 66 种地区语音；发布 EmbeddingGemma 2 技术报告。\n⑩ 中信建投测算谷歌云 26Q3 收入增 **103%**、在手订单环比增约 500 亿至 5610 亿$。\n⑪ 11/18 发布 Gemini 4 Neon，编程智能体指数 58.6 分登顶；Genie 4 世界模型向 Ultra 用户开放。\n⑫ 11/20 桌面版 Gemini 获得电脑操作能力，可跨应用填表、逐动作审批，先向美区付费用户开放。\n⑬ 11/21 Gemini Tasks 并入代拨电话能力并免费开放、覆盖六国；Genie 4 实时世界模型进入 API。\n⑭ 桌面首页搜索按钮让位 Gemini 快捷入口、新增 AI 对话历史侧栏；AI Mode 月活 10 亿。\n⑮ 11/24 AI Mode 将整合 Wallet、Drive 与 Gemini，升级为服务总入口。\n⑯ 11/24 Gemini 智能体协同 Lean 优化量子算法，反正弦子程序降 **290 倍**。\n⑰ 11/25 Gemini 4 Neon 刷新首日使用纪录、AI Mode 默认改 Hydrogen。\n⑱ Q3 云收入 **307.09 亿$、增 103%**，云积压订单 5610 亿$；财报后股价跌 12.64%。\n⑲ 11/27 谷歌修复 Chrome 内 Gemini 内存占用问题，单标签页峰值曾达 **8.4GB**；黑五半日市谷歌涨 0.62%。\n⑳ 11/28 谷歌云开源 TPU Sync 并推 TPU 8tx/8i Max，480B 模型首 Token 延迟降 **90%**。\n㉑ Gemini 4 Neon 单日用量创新高； Workspace 智能体访问 Gmail 等须走官方 MCP 通道、2027/2/1 强制。\n㉒ Alphabet 全年 AI capex **2050 亿$**；Gemini 4 Argon/Carbon 12/1 价格翻倍。\n㉓ 企业 API 份额 **21%→9%**、Antigravity 下架两款；capex 最高 2050 亿$。\n㉔ Gemini 4 Live 首字 **0.39 秒**、翻译覆盖 70+ 语种。\n㉕ 万字访谈称 Personal Agent 统一全家桶、RSI 仍遥远，愿弃部分云收入。",
           "u": "https://www.163.com/dy/article/LC0JD96K05198UNI.html",
           "l": "智通财经"
         }
@@ -110,7 +110,7 @@
       "items": [
         {
           "hl": "把模型选择与编排交给系统，开发者只决定投入等级。",
-          "detail": "① 披露 FY27Q1 云端收入 331.65 亿$、同比 +48%，成第一大业务。\n② 代码平台多模型编排综合编码指数 60 分，成本约减半。\n③ 资本开支 394 亿$低于预期，约 75% 投短周期资产。\n⑨ 11/17 Ignite 发布七款自研 MAI，Code 2 以 Opus 5.5 的 5% 价格实现 96% 性能；自研加速器量产、每瓦 token 提升 1.7 倍。\n⑩ 26Q3 Azure 增 **48%**，微软为五大云厂中唯一自由现金流为正者。\n⑪ Ignite 推出七款 MAI 与 Maia 200，Code 2 以 5% 价达 Opus 5.5 的 96% 质量。\n⑫ Decision 1.1 路由模型正式 GA，同价速度翻倍、已有 4000+ 客户用于路由分类。\n⑭ 微软 AI 负责人称模型已深度参与自我改进、递归自我改进是「危险能力」；Bing 摘要引入广告。\n⑮ 11/23 联合逾 40 家机构发起 AI 透明度倡议，推动行业通用标准。\n⑯ 11/23 与 OpenAI 开源 Shirudo，把 Agent 防护下沉内核层。\n⑰ 11/25 称 Copilot 用落后数月模型亦可，只要便宜；Outlook/Teams/Copilot 全球宕机约 **24 小时**。\n⑱ 微软是五大云厂中**唯一正 FCF**；Agent 365 新增预算政策与支出告警。\n⑲ 富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF **-250 亿$**；高盛看 2027 AI capex 增 50% 至 1.2 万亿$。\n⑳ 放缓校招、全职员工一年减约 5000 人；Copilot 擅改 OneDrive 与 SharePoint 文件引合规争议。\n㉑ 据外媒 Substack 结束与微软收购谈判；应用层 Sierra 17.5 亿$、Lovable ARR 6 亿$ 显示企业 Agent 融资热。\n㉒ AWS Quick 三件套对标 Office/Workspace，**企业办公入口**竞争加剧。\n㉓ 谷歌企业 API 份额下滑、Anthropic 占 55%；云变现看工作流。\n㉔ 高盛测六巨头季度 capex **2330 亿$**、折旧仅 550 亿$。",
+          "detail": "① 披露 FY27Q1 云端收入 331.65 亿$、同比 +48%，成第一大业务。\n② 代码平台多模型编排综合编码指数 60 分，成本约减半。\n③ 资本开支 394 亿$低于预期，约 75% 投短周期资产。\n⑨ 11/17 Ignite 发布七款自研 MAI，Code 2 以 Opus 5.5 的 5% 价格实现 96% 性能；自研加速器量产、每瓦 token 提升 1.7 倍。\n⑩ 26Q3 Azure 增 **48%**，微软为五大云厂中唯一自由现金流为正者。\n⑪ Ignite 推出七款 MAI 与 Maia 200，Code 2 以 5% 价达 Opus 5.5 的 96% 质量。\n⑫ Decision 1.1 路由模型正式 GA，同价速度翻倍、已有 4000+ 客户用于路由分类。\n⑭ 微软 AI 负责人称模型已深度参与自我改进、递归自我改进是「危险能力」；Bing 摘要引入广告。\n⑮ 11/23 联合逾 40 家机构发起 AI 透明度倡议，推动行业通用标准。\n⑯ 11/23 与 OpenAI 开源 Shirudo，把 Agent 防护下沉内核层。\n⑰ 11/25 称 Copilot 用落后数月模型亦可，只要便宜；Outlook/Teams/Copilot 全球宕机约 **24 小时**。\n⑱ 微软是五大云厂中**唯一正 FCF**；Agent 365 新增预算政策与支出告警。\n⑲ 富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF **-250 亿$**；高盛看 2027 AI capex 增 50% 至 1.2 万亿$。\n⑳ 放缓校招、全职员工一年减约 5000 人；Copilot 擅改 OneDrive 与 SharePoint 文件引合规争议。\n㉑ 据外媒 Substack 结束与微软收购谈判；应用层 Sierra 17.5 亿$、Lovable ARR 6 亿$ 显示企业 Agent 融资热。\n㉒ AWS Quick 三件套对标 Office/Workspace，**企业办公入口**竞争加剧。\n㉓ 谷歌企业 API 份额下滑、Anthropic 占 55%；云变现看工作流。\n㉔ 高盛测六巨头季度 capex **2330 亿$**、折旧仅 550 亿$。\n㉕ 微软加入后量子密码联合声明、Azure 强调合规迁移。",
           "u": "https://www.163.com/dy/article/LC0JD96K05198UNI.html",
           "l": "智通财经"
         }
@@ -127,7 +127,7 @@
       "items": [
         {
           "hl": "旗下 Isomorphic Labs 完成 50 亿美元 C 轮融资",
-          "detail": "① 11/19 完成 **50 亿$** C 轮，Greenoaks 与红杉领投。\n② Alphabet、a16z 参与跟投，投向生物基础模型与药物研发。\n③ 2026 年 AI 制药风投规模创纪录。\n⑬ 11/21 Genie 4 世界模型正式进入 Gemini API，可生成 720p、24fps 可交互场景。\n⑭ Gemini 上线 GIF 生成、八国免费；谷歌首页改版把 Gemini 入口置于默认位。\n⑮ 11/24 DeepMind 用智能体与形式化验证探索快速量子算法。\n⑯ 11/24 DeepMind 用 Gemini 4 加 Lean 降低量子算法资源需求，代码库开源。\n⑰ 11/25 Isomorphic 在癌症药物领域获默克更大合作。\n⑱ Gemini 4 Carbon 在 AA 智能指数以 **59 分**居首；Gemini 应用用户破 10 亿。\n⑲ Gemini 4 Carbon 在 Artificial Analysis 智能指数以 **64.8** 分居首；Gemini 应用用户破 10 亿。\n⑳ Gemini 4 Neon 编程指数 59 居首、单任务成本 **6.86$**；七周内谷歌连发四款 Gemini 4。\n㉑ 称递归式自我改进加快发布节奏、Neon 是价格性能最佳平衡点； Gemma 4 31B 量化至约 **21GB**。\n㉒ 新帅 Kavukcuoglu 接替其职位、重申 **AGI 是北极星**，RSI 成四连发引擎。\n㉓ Gemini 七周四发、Neon 编程榜登顶；但账单转化慢一拍。\n㉔ Live 与 Translate 发布、Search Live 加实时画面。",
+          "detail": "① 11/19 完成 **50 亿$** C 轮，Greenoaks 与红杉领投。\n② Alphabet、a16z 参与跟投，投向生物基础模型与药物研发。\n③ 2026 年 AI 制药风投规模创纪录。\n⑬ 11/21 Genie 4 世界模型正式进入 Gemini API，可生成 720p、24fps 可交互场景。\n⑭ Gemini 上线 GIF 生成、八国免费；谷歌首页改版把 Gemini 入口置于默认位。\n⑮ 11/24 DeepMind 用智能体与形式化验证探索快速量子算法。\n⑯ 11/24 DeepMind 用 Gemini 4 加 Lean 降低量子算法资源需求，代码库开源。\n⑰ 11/25 Isomorphic 在癌症药物领域获默克更大合作。\n⑱ Gemini 4 Carbon 在 AA 智能指数以 **59 分**居首；Gemini 应用用户破 10 亿。\n⑲ Gemini 4 Carbon 在 Artificial Analysis 智能指数以 **64.8** 分居首；Gemini 应用用户破 10 亿。\n⑳ Gemini 4 Neon 编程指数 59 居首、单任务成本 **6.86$**；七周内谷歌连发四款 Gemini 4。\n㉑ 称递归式自我改进加快发布节奏、Neon 是价格性能最佳平衡点； Gemma 4 31B 量化至约 **21GB**。\n㉒ 新帅 Kavukcuoglu 接替其职位、重申 **AGI 是北极星**，RSI 成四连发引擎。\n㉓ Gemini 七周四发、Neon 编程榜登顶；但账单转化慢一拍。\n㉔ Live 与 Translate 发布、Search Live 加实时画面。\n㉕ Gemini 4 Live 主打开口速度与主动视频、AlphaGenome 2 定位罕见病突变。",
           "u": "https://aidaily.media/en/daily/2026-11-19",
           "l": "AI Daily"
         }
@@ -144,7 +144,7 @@
       "items": [
         {
           "hl": "把办公协同从文件流转改为围绕任务推进，并全面开放智能体架构。",
-          "detail": "① 发布一体化套件 Buddy One 与腾讯网盘，打通文档会议网盘知识库。\n② 办公智能体累计完成 90 亿次任务，覆盖 500 强 50%。\n③ WorkBuddy 已接混元、GLM、MiniMax、Kimi、DeepSeek。\n⑥ 腾讯 28 周年定调「一半提效、一半 AI 原生」，否认裁员传闻，混元图像 3.5 预览版上线。\n⑧ 11/16 混元推出 Hy4 flash，激活 12B、单任务成本为 Hy4 的 1/20、忙时约为 DeepSeek 的 1/8。\n⑨ 11/18 披露 Hy4 flash 上线首日调用破 **50 万亿**、登顶 OpenRouter 日榜。\n⑪ Hy4 flash 首日调用破 50 万亿，OpenRouter 截至 11/18 周榜以 46.6 万亿空降第二。\n⑫ 11/20 Hy4 正式开源 **770B MoE**、激活 49B、1M 上下文，混元 LLM 系列全量开放；WorkBuddy 日活破千万。\n⑭ 混元 AMA：Hy4 处 **AGI 2.5 级**、后训练仍可大改，拟训更大模型、Hy4-mini 在路线图。\n⑮ 豆包工作与 WorkBuddy 进入免费化竞速，日均 Token 消耗达 **100 万亿**。\n⑯ 11/24 开源 HyMT3 翻译模型，误译降 **43%**、语种扩至 **102 种**。\n⑰ 11/25 混元 Hy4 flash GGUF 量化权重开源，224B 塞进 64GB Mac mini。\n⑱ 11/25 经 AngelSlim 开放 **Hy4 flash GGUF 量化权重**，最小版 410→126GiB。\n⑲ 11/27 发布 **Hy3D 3.6** 原生 3D 模型，面数升至 **200 万**、贴图 8K PBR，上线腾讯云 Token Hub。\n⑳ 11/28 完整开源 DFly2，长上下文吞吐 **+62%**、智能体 +81%；微信开源电商多模态 WeMM-Ecom。\n㉑ 官榜 Hy4 flash **30.8 万亿**第二、增幅 **167%**，仅次于 DeepSeek 1017。\n㉒ Hy4 flash 官榜 **26.6 万亿**第二、增 47%，开源权重继续放量。\n㉓ Hy4 正式版加入电脑操作、AA 智能指数 **34.6**；flash 官榜 24.5 万亿第二。\n㉔ Hy4 单日破 **100 万亿 Tokens**、OpenCode 两周 125 万亿。",
+          "detail": "① 发布一体化套件 Buddy One 与腾讯网盘，打通文档会议网盘知识库。\n② 办公智能体累计完成 90 亿次任务，覆盖 500 强 50%。\n③ WorkBuddy 已接混元、GLM、MiniMax、Kimi、DeepSeek。\n⑥ 腾讯 28 周年定调「一半提效、一半 AI 原生」，否认裁员传闻，混元图像 3.5 预览版上线。\n⑧ 11/16 混元推出 Hy4 flash，激活 12B、单任务成本为 Hy4 的 1/20、忙时约为 DeepSeek 的 1/8。\n⑨ 11/18 披露 Hy4 flash 上线首日调用破 **50 万亿**、登顶 OpenRouter 日榜。\n⑪ Hy4 flash 首日调用破 50 万亿，OpenRouter 截至 11/18 周榜以 46.6 万亿空降第二。\n⑫ 11/20 Hy4 正式开源 **770B MoE**、激活 49B、1M 上下文，混元 LLM 系列全量开放；WorkBuddy 日活破千万。\n⑭ 混元 AMA：Hy4 处 **AGI 2.5 级**、后训练仍可大改，拟训更大模型、Hy4-mini 在路线图。\n⑮ 豆包工作与 WorkBuddy 进入免费化竞速，日均 Token 消耗达 **100 万亿**。\n⑯ 11/24 开源 HyMT3 翻译模型，误译降 **43%**、语种扩至 **102 种**。\n⑰ 11/25 混元 Hy4 flash GGUF 量化权重开源，224B 塞进 64GB Mac mini。\n⑱ 11/25 经 AngelSlim 开放 **Hy4 flash GGUF 量化权重**，最小版 410→126GiB。\n⑲ 11/27 发布 **Hy3D 3.6** 原生 3D 模型，面数升至 **200 万**、贴图 8K PBR，上线腾讯云 Token Hub。\n⑳ 11/28 完整开源 DFly2，长上下文吞吐 **+62%**、智能体 +81%；微信开源电商多模态 WeMM-Ecom。\n㉑ 官榜 Hy4 flash **30.8 万亿**第二、增幅 **167%**，仅次于 DeepSeek 1017。\n㉒ Hy4 flash 官榜 **26.6 万亿**第二、增 47%，开源权重继续放量。\n㉓ Hy4 正式版加入电脑操作、AA 智能指数 **34.6**；flash 官榜 24.5 万亿第二。\n㉔ Hy4 单日破 **100 万亿 Tokens**、OpenCode 两周 125 万亿。\n㉕ Hy4 flash 周榜 **18.66 万亿**第二、TokenHub 补齐 1M 上下文模型矩阵。",
           "u": "https://so.html5.qq.com/page/real/search_news?docid=70000021_3086afd6cea97352",
           "l": "央广网"
         }
@@ -161,7 +161,7 @@
       "items": [
         {
           "hl": "开源许可证转移分发却不留存收益，加速价格比较与流量替代",
-          "detail": "① 对缺乏差异化的模型，更广分发会加速价格比较与流量替代。\n② Moonshot 传新一轮私募 **500 亿$**、DeepSeek 二轮估值约 **1055 亿$**。\n③ 差异化必须比复制被采纳的速度更快地更新。\n⑬ 复盘 Anthropic 上市周：纳指单周 -10%、AI 板块一周蒸发约 **4 万亿$**，买方拒买浮现。\n⑭ 复盘 11/21 纳指单日 -5.28%、费半 -10.73%，七巨头一个半月蒸发超 **4 万亿$**。\n⑮ 关注中国互联网利润拐点，企业 AI 采购从「造」转向「管」。\n⑯ 官榜 DeepSeek **66.8 万亿**居首、Hy4 flash 23.5 万亿第二；中国模型占前五多席。\n⑰ 11/25 维持英伟达“减持”、定性复职为**缓解性反弹**；费半单日重挫 **7.88%**。\n⑱ 路透统计五大云厂前 9 月 capex **5569 亿$** 首超经营现金流，信用市场 CDS 创新高。\n⑲ 测算超大规模数据中心 capex 增速 2026 年 86%→2027 年 **48%**；Token 用量环比 +79% 但均价 -39%、支出增速降至 8%。\n⑳ 官榜请求份额 DeepSeek 25.4%、OpenAI 16.8%、谷歌 16.1%、腾讯 11.7%，头部集中度继续变化。\n㉑ 官榜请求份额 DeepSeek 25.4%、OpenAI 16.8%、谷歌 16.1%、腾讯 11.7%（腾讯 +495%）。\n㉒ 市场按**两套标准估值** AI 资产：基础设施看订单，模型公司看利润率。\n㉓ GPU 租赁价跌 **30%—40%**、算力资产改用利用率定价。\n㉔ 2027 capex 预测下修约 **10%**、多空比 1.5 创 2016 低。",
+          "detail": "① 对缺乏差异化的模型，更广分发会加速价格比较与流量替代。\n② Moonshot 传新一轮私募 **500 亿$**、DeepSeek 二轮估值约 **1055 亿$**。\n③ 差异化必须比复制被采纳的速度更快地更新。\n⑬ 复盘 Anthropic 上市周：纳指单周 -10%、AI 板块一周蒸发约 **4 万亿$**，买方拒买浮现。\n⑭ 复盘 11/21 纳指单日 -5.28%、费半 -10.73%，七巨头一个半月蒸发超 **4 万亿$**。\n⑮ 关注中国互联网利润拐点，企业 AI 采购从「造」转向「管」。\n⑯ 官榜 DeepSeek **66.8 万亿**居首、Hy4 flash 23.5 万亿第二；中国模型占前五多席。\n⑰ 11/25 维持英伟达“减持”、定性复职为**缓解性反弹**；费半单日重挫 **7.88%**。\n⑱ 路透统计五大云厂前 9 月 capex **5569 亿$** 首超经营现金流，信用市场 CDS 创新高。\n⑲ 测算超大规模数据中心 capex 增速 2026 年 86%→2027 年 **48%**；Token 用量环比 +79% 但均价 -39%、支出增速降至 8%。\n⑳ 官榜请求份额 DeepSeek 25.4%、OpenAI 16.8%、谷歌 16.1%、腾讯 11.7%，头部集中度继续变化。\n㉑ 官榜请求份额 DeepSeek 25.4%、OpenAI 16.8%、谷歌 16.1%、腾讯 11.7%（腾讯 +495%）。\n㉒ 市场按**两套标准估值** AI 资产：基础设施看订单，模型公司看利润率。\n㉓ GPU 租赁价跌 **30%—40%**、算力资产改用利用率定价。\n㉔ 2027 capex 预测下修约 **10%**、多空比 1.5 创 2016 低。\n㉕ 提示 capex 靠债务扩张会收窄 ROIC-WACC、高杠杆主体对融资更敏感。",
           "u": "https://www.opensourceway.blog/en/posts/china-open-source-daily/2026/11/2026-11-19",
           "l": "开源之道"
         }
@@ -178,7 +178,7 @@
       "items": [
         {
           "hl": "首份财报用超预期营收与指引回应治理动荡。",
-          "detail": "① FY27Q3 营收 1158 亿$、同比 +103%，数据中心 1076 亿$、同比 +110%。\n② Q4 指引 1300 亿$、高于市场预期 1251 亿$，不含中国数据中心收入。\n③ 董事会追加 1500 亿$ 回购授权、季末剩余 2273 亿$。\n④ 称新一代平台是史上爬坡最快产品、路线图按计划推进。\n⑤ 英伟达 Q3 营收 **1158 亿$**、Q4 指引 **1300 亿$**；董事会新设国家安全与出口管制监督委员会。\n⑪ 英伟达连续第六日下跌；与微软扩展全栈合作，Vera Rubin NVL72 已在 Azure 数据中心运行。\n⑭ 英伟达较 10 月高点回撤 **47.5%**、单周跌 22.9%，算力回报预期被重估。\n⑮ 据媒体报道英伟达管理层或有调整，算力链预期待官方确认。\n⑯ 据媒体报道，11/23 董事会一致恢复黄仁勋职务；公司同步设国家安全与出口管制监督委员会。\n⑰ 11/25 黄仁勋全员会道歉；英伟达收 **155.38$**、跌 **5.86%**。\n⑱ 英伟达五年期 CDS 破 11/20 前高，AI 算力链进入**信用重定价**阶段。\n⑲ 英伟达 11/27 黑五半日市收 150.62$、涨 0.88%，成交额 **241.76 亿$** 居首；B200 租赁价涨 10.9%。\n⑳ Nemotron 3 Ultra (free) 官榜 4.27 万亿列第九、当日榜 634B；英伟达开源生图模型 300 亿参数。\n㉑ Nemotron 3 Ultra (free) 官榜 **4.31 万亿**列第九、+16%，开源模型调用持续放量。\n㉒ AI 债券收益率冲 **17.9%**，融资条件收紧警示算力链重定价。\n㉓ GTC 前 15 连发、重申最高 **5000 亿$** 本土 AI 基建。\n㉔ GTC 开源 Nemotron 4、Ultra 达 **2 万亿参数**。",
+          "detail": "① FY27Q3 营收 1158 亿$、同比 +103%，数据中心 1076 亿$、同比 +110%。\n② Q4 指引 1300 亿$、高于市场预期 1251 亿$，不含中国数据中心收入。\n③ 董事会追加 1500 亿$ 回购授权、季末剩余 2273 亿$。\n④ 称新一代平台是史上爬坡最快产品、路线图按计划推进。\n⑤ 英伟达 Q3 营收 **1158 亿$**、Q4 指引 **1300 亿$**；董事会新设国家安全与出口管制监督委员会。\n⑪ 英伟达连续第六日下跌；与微软扩展全栈合作，Vera Rubin NVL72 已在 Azure 数据中心运行。\n⑭ 英伟达较 10 月高点回撤 **47.5%**、单周跌 22.9%，算力回报预期被重估。\n⑮ 据媒体报道英伟达管理层或有调整，算力链预期待官方确认。\n⑯ 据媒体报道，11/23 董事会一致恢复黄仁勋职务；公司同步设国家安全与出口管制监督委员会。\n⑰ 11/25 黄仁勋全员会道歉；英伟达收 **155.38$**、跌 **5.86%**。\n⑱ 英伟达五年期 CDS 破 11/20 前高，AI 算力链进入**信用重定价**阶段。\n⑲ 英伟达 11/27 黑五半日市收 150.62$、涨 0.88%，成交额 **241.76 亿$** 居首；B200 租赁价涨 10.9%。\n⑳ Nemotron 3 Ultra (free) 官榜 4.27 万亿列第九、当日榜 634B；英伟达开源生图模型 300 亿参数。\n㉑ Nemotron 3 Ultra (free) 官榜 **4.31 万亿**列第九、+16%，开源模型调用持续放量。\n㉒ AI 债券收益率冲 **17.9%**，融资条件收紧警示算力链重定价。\n㉓ GTC 前 15 连发、重申最高 **5000 亿$** 本土 AI 基建。\n㉔ GTC 开源 Nemotron 4、Ultra 达 **2 万亿参数**。\n㉕ 12/3 收 **150.57$** 微跌、GTC 华盛顿现身重申算力供需紧平衡。",
           "u": "https://stock.10jqka.com.cn/usstock/20261118/c681932108.shtml",
           "l": "同花顺财经"
         }
@@ -195,7 +195,7 @@
       "items": [
         {
           "hl": "按招股书估 Anthropic 股权约 1.475 万亿$，处估值区间下沿",
-          "detail": "① 依据 S-1 财务数据给出约 **1.475 万亿$** 股权估值。\n② 认为 AI 高增长方向确定，但估值上限分歧大。\n③ 核心分歧在算力成本能否续降与企客采纳节奏。\n⑬ 就 Anthropic 上市表态：高增长方向确定，但估值上限分歧大，现金流兑现是关键变量。\n⑭ 就 IPO 收官再表态：增长方向确定，但现金流兑现才是估值锚。\n⑮ 就 IPO 后 AI 资产定价再表态：现金流兑现才是估值锚。\n⑯ Anthropic 破发、约 **9009 亿美元**算力承诺待验证，现金流兑现才是估值锚。\n⑰ 就破发再表态：估值锚应从募资额切回**自由现金流兑现**。\n⑱ 提示 AI 标的估值应回到**自由现金流**，募资额不是护城河（ANT 破发后反弹）。\n⑲ 提示 AI 估值回到**自由现金流**：四家云厂 Q3 FCF 合计 -250 亿$，capex 表态不等于回报。\n⑳ 美团王兴预计明年 AI capex 低于今年、算力已锁价，资本纪律初现。\n㉑ Sierra 估值约 300 亿$、AI 应用层资本升温； Anthropic 约 9000 亿$ 算力承诺仍待现金流验证。\n㉒ 估值不再为远期预期付款，要求**预期与利润对账**。\n㉓ AI 资产按现金流重估：烧 450 亿$ 对营收 350 亿$。\n㉔ Token 支出近六周停滞、回报须与现金流对账。",
+          "detail": "① 依据 S-1 财务数据给出约 **1.475 万亿$** 股权估值。\n② 认为 AI 高增长方向确定，但估值上限分歧大。\n③ 核心分歧在算力成本能否续降与企客采纳节奏。\n⑬ 就 Anthropic 上市表态：高增长方向确定，但估值上限分歧大，现金流兑现是关键变量。\n⑭ 就 IPO 收官再表态：增长方向确定，但现金流兑现才是估值锚。\n⑮ 就 IPO 后 AI 资产定价再表态：现金流兑现才是估值锚。\n⑯ Anthropic 破发、约 **9009 亿美元**算力承诺待验证，现金流兑现才是估值锚。\n⑰ 就破发再表态：估值锚应从募资额切回**自由现金流兑现**。\n⑱ 提示 AI 标的估值应回到**自由现金流**，募资额不是护城河（ANT 破发后反弹）。\n⑲ 提示 AI 估值回到**自由现金流**：四家云厂 Q3 FCF 合计 -250 亿$，capex 表态不等于回报。\n⑳ 美团王兴预计明年 AI capex 低于今年、算力已锁价，资本纪律初现。\n㉑ Sierra 估值约 300 亿$、AI 应用层资本升温； Anthropic 约 9000 亿$ 算力承诺仍待现金流验证。\n㉒ 估值不再为远期预期付款，要求**预期与利润对账**。\n㉓ AI 资产按现金流重估：烧 450 亿$ 对营收 350 亿$。\n㉔ Token 支出近六周停滞、回报须与现金流对账。\n㉕ AI 资产须以现金流对账、订单规模不等于股东回报。",
           "u": "https://en.theblockbeats.news/flash/378016",
           "l": "BlockBeats"
         }
@@ -212,7 +212,7 @@
       "items": [
         {
           "hl": "把竞争从参数军备转向 C 端个人智能体的生态闭环。",
-          "detail": "① 个人智能体 千问 Go! 实测完成延误理赔 70 元、价保退 52 元。\n② 串联淘宝、高德、飞猪与支付宝，嵌入存量客户端导流。\n③ 千问办公暂坚守自研 Qwen3.8-Max，未开放第三方模型。\n⑥ 百度世界推出「词元所」大模型交易所，日均 token 超 7000 亿；阿里申请平头哥赴港独立上市。\n⑤ 11/15 推出 Qwen4-Max 预览版、支持 100 万 token 上下文，千问办公 2.0 数字员工可进钉钉群，Qwen Code 1.0 合并开源。\n⑧ 11/16 正式发布 Qwen4-Max，总参 2.4T、API 降价 25%、单任务费用降 58%，Code Arena 前端盲测第 6。\n⑨ 11/18 Qwen4-Max 正式可用，个人与团队版同步上线、API 成本降超 **60%**。\n⑪ Qwen4-Max 11/19 马来西亚 Qwen 大会亮相，SuperCLUE 新榜与 Kimi、Hy4 并列国内第一。\n⑫ 财报季解读：闲鱼 AI 编程与 AI 漫剧服务订单增 **157%**，千问天猫超市上线 AI 周期购。\n⑬ FY27Q2 解读：AI 云收入 **609.73 亿**、+53%，外部客户增速创近六年新高，capex 峰值判断在 2027H1。\n⑭ 与华科共建 AI 安全联合研究中心、三年投入 **1000 万元**、首期 9 课题开题。\n⑮ Qwen4-Max 预览版放出、单任务成本降约 **60%**，首发 TokenPlan 一折。\n⑯ 文心 Flash Preview 开源、智谱 GLM-5.4 换 Loop 架构，国产模型开源竞速加剧。\n⑰ Qwen4-Max 订阅最低约**原价一折**；SuperCLUE 超长文本检索以 51.38 分居首。\n⑱ Qwen 团队年内吸纳**数百名研究员**、Token Foundry 取消层级；两周内开源 Qwen4-Max 中小尺寸。\n⑲ OpenRouter 周榜（截至 11/26）Qwen 请求份额 **7.1%**、环比 +32%，国产模型在周榜前十占多席。\n⑳ 官榜 Qwen 未进前十、GLM 5.3 Flash 13.2 万亿第四，国产份额向 DeepSeek 与智谱集中。\n㉑ 官榜 Qwen 份额 7.1%、+32%； 数据局明确为数据付费，高质量语料定价利好头部语料方。\n㉒ Qwen4-Max 单任务成本降 **58%**、Token 消耗减 24%—35%。\n㉓ 全双工语音 Qwen-Audio-3.1-Live 上线、最多 **4 路并行**。\n㉔ Qwen4-Max 转正式计费、预览折扣退场。",
+          "detail": "① 个人智能体 千问 Go! 实测完成延误理赔 70 元、价保退 52 元。\n② 串联淘宝、高德、飞猪与支付宝，嵌入存量客户端导流。\n③ 千问办公暂坚守自研 Qwen3.8-Max，未开放第三方模型。\n⑥ 百度世界推出「词元所」大模型交易所，日均 token 超 7000 亿；阿里申请平头哥赴港独立上市。\n⑤ 11/15 推出 Qwen4-Max 预览版、支持 100 万 token 上下文，千问办公 2.0 数字员工可进钉钉群，Qwen Code 1.0 合并开源。\n⑧ 11/16 正式发布 Qwen4-Max，总参 2.4T、API 降价 25%、单任务费用降 58%，Code Arena 前端盲测第 6。\n⑨ 11/18 Qwen4-Max 正式可用，个人与团队版同步上线、API 成本降超 **60%**。\n⑪ Qwen4-Max 11/19 马来西亚 Qwen 大会亮相，SuperCLUE 新榜与 Kimi、Hy4 并列国内第一。\n⑫ 财报季解读：闲鱼 AI 编程与 AI 漫剧服务订单增 **157%**，千问天猫超市上线 AI 周期购。\n⑬ FY27Q2 解读：AI 云收入 **609.73 亿**、+53%，外部客户增速创近六年新高，capex 峰值判断在 2027H1。\n⑭ 与华科共建 AI 安全联合研究中心、三年投入 **1000 万元**、首期 9 课题开题。\n⑮ Qwen4-Max 预览版放出、单任务成本降约 **60%**，首发 TokenPlan 一折。\n⑯ 文心 Flash Preview 开源、智谱 GLM-5.4 换 Loop 架构，国产模型开源竞速加剧。\n⑰ Qwen4-Max 订阅最低约**原价一折**；SuperCLUE 超长文本检索以 51.38 分居首。\n⑱ Qwen 团队年内吸纳**数百名研究员**、Token Foundry 取消层级；两周内开源 Qwen4-Max 中小尺寸。\n⑲ OpenRouter 周榜（截至 11/26）Qwen 请求份额 **7.1%**、环比 +32%，国产模型在周榜前十占多席。\n⑳ 官榜 Qwen 未进前十、GLM 5.3 Flash 13.2 万亿第四，国产份额向 DeepSeek 与智谱集中。\n㉑ 官榜 Qwen 份额 7.1%、+32%； 数据局明确为数据付费，高质量语料定价利好头部语料方。\n㉒ Qwen4-Max 单任务成本降 **58%**、Token 消耗减 24%—35%。\n㉓ 全双工语音 Qwen-Audio-3.1-Live 上线、最多 **4 路并行**。\n㉔ Qwen4-Max 转正式计费、预览折扣退场。\n㉕ Qwen-Audio-3.1-Live 全双工落地，中国智能榜 Qwen4 Max 43 分第二。",
           "u": "https://ainativefoundation.org/china-ai-native-industry-insights-20261118-alibaba-tencent-qoder-more",
           "l": "AI Native Foundation"
         }
@@ -224,24 +224,24 @@
       }
     }
   ],
-  "leadersSummary": "① **奥特曼**付费破 1 亿、Dots 下放。\n② **阿莫迪** Q3 营收反超对手。\n③ **皮查伊** Live 首字 0.39 秒。\n④ **汤道生** Hy4 单日 100 万亿。",
+  "leadersSummary": "① **奥特曼**把 Dots 搬进 AWS 本地。\n② **阿莫迪**股价创新高 121$。\n③ **皮查伊**押注 Personal Agent。\n④ **汤道生** Hy4 flash 榜第二。",
   "institutionViews": [
     {
-      "name": "高盛 / Silicon Data",
+      "name": "标普全球 / Visible Alpha",
       "items": [
         {
-          "s": "① Token 支出增长近 **6 周停滞**。\n② 价格指数 5 月 2.0→**0.71**。\n③ 2027 capex 预测下修约 **10%**。",
-          "u": "https://news.qq.com/rain/a/20261202A08LM400",
+          "s": "① 五大云厂五年 capex 上调至 **5.8 万亿$**。\n② 投资强度 **206%**、1980 年来最高。\n③ 自由现金流转负、净债务 2028 翻倍。",
+          "u": "https://news.qq.com/rain/a/20261203A0FBUT00",
           "l": "腾讯新闻"
         }
       ]
     },
     {
-      "name": "美银 / 基金经理调查",
+      "name": "中金 / FactSet",
       "items": [
         {
-          "s": "① 科技股超配 **37%→12%**、20 年最大降幅。\n② **52%** 预期半年内削减 capex。\n③ 信息技术多空比 1.5、创 2016 年来最低。",
-          "u": "https://news.qq.com/rain/a/20261202A0F1PL00",
+          "s": "① 2026 capex 超 **7700 亿$**、+86.4%。\n② 2027 或破 **1 万亿$**、+44.2%。\n③ 全球 5.6 万亿$、**63% 需外部融资**。",
+          "u": "https://news.qq.com/rain/a/20261203A07O2C00",
           "l": "腾讯新闻"
         }
       ]
@@ -307,138 +307,61 @@
       }
     }
   ],
-  "instsSummary": "① **高盛**Token 支出六周停滞。\n② **美银**科技超配 37%→12%。\n③ **Silicon Data**价格指数 0.71。\n④ **基金经理**52% 预期减 capex。",
+  "instsSummary": "① **标普**五年 capex 5.8 万亿$。\n② **中金**2027 或破万亿$。\n③ **标普**投资强度 206% 新高。\n④ **中金**63% 靠外部融资。",
   "topNews": [
     {
-      "t": "**ChatGPT 破 1 亿付费**：Dots 下放 20$ 档",
+      "t": "**Anthropic 创新高 121.04$**：+8.28%",
+      "l": "腾讯证券",
+      "u": "https://gu.qq.com/usANT.OQ"
+    },
+    {
+      "t": "**NSA 携八巨头推后量子密码**：AI 敲动加密资产",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261202A0GJ8500"
+      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
     },
     {
-      "t": "**腾讯 Hy4 单日破 100 万亿 Tokens**",
+      "t": "**标普测五大云厂 5.8 万亿$ capex**：现金流转负",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261202A0DUSP00"
+      "u": "https://news.qq.com/rain/a/20261203A0FBUT00"
     },
     {
-      "t": "**英伟达 GTC 开源 2 万亿参数模型**",
-      "l": "芯东西",
-      "u": "https://news.qq.com/rain/a/20261202A0BI6300"
-    },
-    {
-      "t": "**Gemini 4 Live 首字 0.39 秒**：快三倍",
-      "l": "Unite.AI",
-      "u": "https://www.unite.ai/google-cuts-gemini-4-live-voice-and-translation-latency"
-    },
-    {
-      "t": "**高盛警示 Token 支出六周停滞**",
+      "t": "**中金测 2027 capex 破万亿$**：63% 靠外部融资",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261202A08LM400"
+      "u": "https://news.qq.com/rain/a/20261203A07O2C00"
     },
     {
-      "t": "**科技股超配 37%→12%**：20 年最大降幅",
+      "t": "**Gemini 4 Live 打通全入口**：首字 0.39 秒",
+      "l": "36氪",
+      "u": "https://36kr.com/p/4095866956710656"
+    },
+    {
+      "t": "**豆包工作推 AI 同事**：团队智能体进飞书",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261202A0F1PL00"
+      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
     },
     {
-      "t": "**GLM-5.4 API 上线**：价格与上代持平",
-      "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261202A09S3G00"
+      "t": "**AWS 首次本地部署 Claude**：数据主权松绑",
+      "l": "每日早报",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**Qwen4-Max 转正式计费**：折扣退场",
-      "l": "阿里云",
-      "u": "https://www.alibabacloud.com/help/zh/model-studio/qwen4-max-preview"
+      "t": "**亚马逊开源 1.1T 代码模型 Ergo**：DeepSWE 74.2%",
+      "l": "每日早报",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**Anthropic Q3 营收反超 OpenAI**：约 170 亿$",
-      "l": "新浪财经",
-      "u": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexn9386330.shtml"
+      "t": "**Jeff Dean 创业融 12 亿$**：种子轮纪录",
+      "l": "每日早报",
+      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
     },
     {
-      "t": "**DeepSeek 官榜单周 111 万亿**：继续居首",
-      "l": "OpenRouter",
-      "u": "https://openrouter.ai/rankings"
+      "t": "**DeepSeek 周榜 123 万亿**：滚动 7 天居首",
+      "l": "What's Trending",
+      "u": "https://whatstrending.ai/models"
     }
   ],
-  "newsSummary": "① **变现侧**付费破 1 亿、Dots 下放。\n② **调用侧**Hy4 单日 100 万亿。\n③ **预期侧**capex 下修约 10%。\n④ **份额侧**DeepSeek 111 万亿。",
+  "newsSummary": "① **资本侧**Anthropic 创新高。\n② **政策侧**八巨头推后量子。\n③ **模型侧**Gemini Live 全入口。\n④ **榜单侧**DeepSeek 123 万亿。",
   "launchCalendar": [
-    {
-      "d": "11/30",
-      "brand": "字节跳动",
-      "evt": "开源音频模型 Seed Audio 1.5",
-      "product": "Seed Audio 1.5",
-      "point": "**30+ 语种**配音"
-    },
-    {
-      "d": "11/30",
-      "brand": "阿里",
-      "evt": "Qwen4-Max 单任务成本降 58%",
-      "product": "Qwen4-Max 降本",
-      "point": "单任务**26.58→11.16 元**"
-    },
-    {
-      "d": "11/30",
-      "brand": "Anthropic",
-      "evt": "11 月 ARR 有望超预期",
-      "product": "11 月 ARR",
-      "point": "广发预测**891 亿$**"
-    },
-    {
-      "d": "11/30",
-      "brand": "Ramp",
-      "evt": "十月样本 Token 均价降 21%",
-      "product": "Ramp 价格指数",
-      "point": "均价 **-21%**、用量 +36%"
-    },
-    {
-      "d": "11/30",
-      "brand": "阿里",
-      "evt": "Qwen-Audio-3.1-Live 全双工语音",
-      "product": "全双工语音",
-      "point": "**4 路并行**、边听边说"
-    },
-    {
-      "d": "12/1",
-      "brand": "OpenRouter",
-      "evt": "官方周榜刷新（截至 12/1）",
-      "product": "官榜刷新",
-      "point": "官方周榜 DeepSeek **111 万亿**"
-    },
-    {
-      "d": "12/1",
-      "brand": "DeepSeek",
-      "evt": "V4.1 Flash 1017 计费满月",
-      "product": "Harness 计费",
-      "point": "工具调用满月复盘"
-    },
-    {
-      "d": "12/1",
-      "brand": "谷歌",
-      "evt": "Gemini 4 Argon/Carbon 价格翻倍",
-      "product": "Gemini 4 涨价",
-      "point": "$2/$10→**$4/$20**"
-    },
-    {
-      "d": "12/1",
-      "brand": "OpenAI",
-      "evt": "现金消耗升至 450 亿$、融资遇冷",
-      "product": "OpenAI 融资遇冷",
-      "point": "烧 **450 亿$**、估值降至 1.25 万亿$"
-    },
-    {
-      "d": "12/1",
-      "brand": "英伟达",
-      "evt": "GPU 多年期租赁价暴跌",
-      "product": "GPU 租赁降价",
-      "point": "长约租金**跌 30%—40%**"
-    },
-    {
-      "d": "12/1",
-      "brand": "Menlo Ventures",
-      "evt": "企业 API 支出份额调查",
-      "product": "企业 API 份额",
-      "point": "谷歌 **21%→9%**、Anthropic 55%"
-    },
     {
       "d": "12/1",
       "brand": "字节跳动",
@@ -559,6 +482,83 @@
       "point": "近 **170 亿$**、高对手 70 亿"
     },
     {
+      "d": "12/3",
+      "brand": "OpenRouter",
+      "evt": "滚动榜刷新（截至 12/3）",
+      "product": "官榜刷新",
+      "point": "滚动 7 天 DeepSeek **123.34 万亿**"
+    },
+    {
+      "d": "12/3",
+      "brand": "Anthropic",
+      "evt": "股价创历史新高 121.04$",
+      "product": "股价创新高",
+      "point": "收 **121.04$**、+8.28%"
+    },
+    {
+      "d": "12/3",
+      "brand": "美国国家安全局",
+      "evt": "要求国安系统迁抗量子密码",
+      "product": "后量子密码指引",
+      "point": "八家科技巨头联合背书"
+    },
+    {
+      "d": "12/3",
+      "brand": "标普全球",
+      "evt": "上调五大云厂五年资本开支",
+      "product": "5.8万亿 capex",
+      "point": "自由现金流 2026—28 转负"
+    },
+    {
+      "d": "12/3",
+      "brand": "中金公司",
+      "evt": "测算 2027 资本开支破万亿",
+      "product": "capex 破万亿预测",
+      "point": "2027 超 **1 万亿$**、+44.2%"
+    },
+    {
+      "d": "12/3",
+      "brand": "谷歌",
+      "evt": "Gemini 4 Live 打通搜索与工具入口",
+      "product": "Gemini 4 Live",
+      "point": "首字 **0.39 秒**、Tau 79.6%"
+    },
+    {
+      "d": "12/3",
+      "brand": "字节跳动",
+      "evt": "豆包工作推出 AI 同事",
+      "product": "豆包 AI 同事",
+      "point": "飞书原生打通、独立权限"
+    },
+    {
+      "d": "12/3",
+      "brand": "AWS",
+      "evt": "首次支持 Claude 本地数据中心部署",
+      "product": "Claude 本地部署",
+      "point": "AI Factories 托管、数据不出域"
+    },
+    {
+      "d": "12/3",
+      "brand": "亚马逊",
+      "evt": "开源 1.1T 参数 MoE 代码模型",
+      "product": "Ergo 开源",
+      "point": "激活 550 亿、DeepSWE **74.2%**"
+    },
+    {
+      "d": "12/3",
+      "brand": "Jeff Dean",
+      "evt": "新公司 Discovery Loop 获种子轮",
+      "product": "Discovery Loop",
+      "point": "种子轮 **12 亿$**、方向未披露"
+    },
+    {
+      "d": "12/3",
+      "brand": "月之暗面",
+      "evt": "Kimi K3.1 Pro 登顶中国智能榜",
+      "product": "Kimi K3.1 Pro",
+      "point": "智能指数 **47 分**居首"
+    },
+    {
       "d": "Q4",
       "brand": "腾讯",
       "evt": "混元 Hy4 正式版",
@@ -575,6 +575,27 @@
   ],
   "productSummary": [
     {
+      "brand": "字节跳动",
+      "product": "豆包 AI 同事",
+      "selling": "团队智能体进飞书",
+      "intent": "企业场景落地",
+      "insight": "权限先于放权"
+    },
+    {
+      "brand": "Anthropic",
+      "product": "Claude 本地部署",
+      "selling": "数据不出域",
+      "intent": "松绑数据主权",
+      "insight": "本地化是卖点"
+    },
+    {
+      "brand": "亚马逊",
+      "product": "Ergo",
+      "selling": "1.1T MoE 开源",
+      "intent": "智能体编程下沉",
+      "insight": "看生态位非参数"
+    },
+    {
       "brand": "谷歌",
       "product": "Gemini 4 Live",
       "selling": "首字 0.39 秒",
@@ -582,183 +603,22 @@
       "insight": "延迟即体验"
     },
     {
-      "brand": "字节跳动",
-      "product": "Seedance Space",
-      "selling": "180 度 3D 视频",
-      "intent": "补空间内容",
-      "insight": "模型先于终端"
-    },
-    {
-      "brand": "智谱",
-      "product": "GLM-5.4 API",
-      "selling": "同价升能力",
-      "intent": "泛 Coding 突围",
-      "insight": "开源换生态"
+      "brand": "月之暗面",
+      "product": "Kimi K3.1 Pro",
+      "selling": "智能榜 47 分",
+      "intent": "旗舰能力卡位",
+      "insight": "规模不等于智能"
     },
     {
       "brand": "OpenAI",
-      "product": "Dots 智能体",
-      "selling": "下放 20$ Plus",
+      "product": "Dots 扩围",
+      "selling": "进 Plus 与欧盟",
       "intent": "扩大付费盘",
-      "insight": "订阅是主轴"
-    },
-    {
-      "brand": "阿里",
-      "product": "Qwen4-Max",
-      "selling": "旗舰多模态",
-      "intent": "转正式计费",
-      "insight": "折扣红利退场"
-    },
-    {
-      "brand": "英伟达",
-      "product": "Nemotron 4",
-      "selling": "2 万亿参数开源",
-      "intent": "Agent 生态卡位",
-      "insight": "开源非让利"
+      "insight": "订阅仍是主轴"
     }
   ],
-  "productsSummary": "① **Dots** 下放 20$ Plus。\n② **Gemini 4 Live**首字 0.39 秒。\n③ **GLM-5.4**同价升能力。\n④ **Qwen4-Max**转正式计费。",
+  "productsSummary": "① **AI 同事**进飞书。\n② **Claude** 本地部署。\n③ **Ergo** 开源 1.1T。\n④ **Kimi** 智能榜 47 分居首。",
   "newProducts": [
-    {
-      "brand": "Anthropic",
-      "color": "#191919",
-      "tag": "安全治理",
-      "date": "11/30",
-      "summary": "Dario 发长文宣布下一代 Claude 预训练推迟至少 6 周、暂停新前沿模型全面发布。",
-      "table": {
-        "rows": [
-          {
-            "k": "用户规模",
-            "v": "企业级 API 与 Claude 订阅用户"
-          },
-          {
-            "k": "核心能力",
-            "v": "前沿预训练、滥用分类器、RSI 限速"
-          },
-          {
-            "k": "用户评价",
-            "v": "主动限速换信任、股价反涨"
-          },
-          {
-            "k": "商业化",
-            "v": "11 月 ARR 有望 891 亿$"
-          }
-        ]
-      },
-      "analysis": "① **推迟预训练**：至少 6 周、加强权重安全。\n② **暂停发布**：滥用分类器未达标。\n③ **RSI 限速**：14 天等待期。"
-    },
-    {
-      "brand": "谷歌",
-      "color": "#4285f4",
-      "tag": "定价策略",
-      "date": "12/1",
-      "summary": "Gemini 4 Argon/Carbon 价格翻倍，输入 $2→$4、输出 $10→$20 每百万 token。",
-      "table": {
-        "rows": [
-          {
-            "k": "用户规模",
-            "v": "Gemini API 开发者与中小企业"
-          },
-          {
-            "k": "核心能力",
-            "v": "Argon/Carbon 面向复杂长周期任务"
-          },
-          {
-            "k": "用户评价",
-            "v": "低价窗口关闭、成本重算"
-          },
-          {
-            "k": "商业化",
-            "v": "引入价格翻倍、Neon 维持 $3/$15"
-          }
-        ]
-      },
-      "analysis": "① **涨价**：Argon/Carbon 输入翻倍。\n② **分层**：Neon/Hydrogen 价格不变。\n③ **退役**：2.5 系列静默路由。"
-    },
-    {
-      "brand": "亚马逊",
-      "color": "#ff9900",
-      "tag": "云业务",
-      "date": "11/30",
-      "summary": "亚马逊拟向 AWS 外客户销售 Trainium 整套系统，并推 Quick 办公三件套。",
-      "table": {
-        "rows": [
-          {
-            "k": "用户规模",
-            "v": "云企业客户与办公协作团队"
-          },
-          {
-            "k": "核心能力",
-            "v": "自研算力系统、AI 原生文档协作"
-          },
-          {
-            "k": "用户评价",
-            "v": "Quick 三件套对标 Office/Workspace"
-          },
-          {
-            "k": "商业化",
-            "v": "2027 下半年对外供货"
-          }
-        ]
-      },
-      "analysis": "① **外售**：自研从降本走向创收。\n② **办公**：三件套切入协作入口。\n③ **对标**：直面微软与谷歌。"
-    },
-    {
-      "brand": "字节跳动",
-      "color": "#415fff",
-      "tag": "音频模型",
-      "date": "11/30",
-      "summary": "字节开源 Seed Audio 1.5，支持 30+ 语种配音、单次生成最长 6 分钟。",
-      "table": {
-        "rows": [
-          {
-            "k": "用户规模",
-            "v": "内容创作者与本地化团队"
-          },
-          {
-            "k": "核心能力",
-            "v": "文本/音频/视频参考、多轨分离"
-          },
-          {
-            "k": "用户评价",
-            "v": "开放权重、补齐 Seed 矩阵"
-          },
-          {
-            "k": "商业化",
-            "v": "API 与火山引擎集成"
-          }
-        ]
-      },
-      "analysis": "① **多语种**：配音覆盖 30+ 语种。\n② **多轨分离**：参考输入更灵活。\n③ **开源**：权重开放促生态。"
-    },
-    {
-      "brand": "阿里",
-      "color": "#ff6900",
-      "tag": "旗舰降本",
-      "date": "11/30",
-      "summary": "Qwen4-Max 单任务均费 26.58→11.16 元、降 58%，Token 消耗减 24%—35%。",
-      "table": {
-        "rows": [
-          {
-            "k": "用户规模",
-            "v": "企业级长文档与代码库用户"
-          },
-          {
-            "k": "核心能力",
-            "v": "2.4 万亿参数、图文视频输入"
-          },
-          {
-            "k": "用户评价",
-            "v": "同性能下成本显著下降"
-          },
-          {
-            "k": "商业化",
-            "v": "旗舰转向真实工作流"
-          }
-        ]
-      },
-      "analysis": "① **降本**：单任务均费砍 58%。\n② **省 token**：消耗减 24%—35%。\n③ **落地**：拼交付不拼跑分。"
-    },
     {
       "brand": "阿里",
       "color": "#ff6900",
@@ -1038,6 +898,146 @@
         ]
       },
       "analysis": "① **转正**：预览期结束、折扣取消。\n② **兼容**：双接口降低迁移成本。\n③ **成本**：预算按正式价重算。"
+    },
+    {
+      "brand": "字节跳动",
+      "color": "#ff6900",
+      "tag": "团队智能体",
+      "date": "12/3",
+      "summary": "豆包工作推出 AI 同事，面向企业客户开放，由豆包工作伙伴升级而来。",
+      "table": {
+        "rows": [
+          {
+            "k": "用户规模",
+            "v": "飞书企业客户与团队"
+          },
+          {
+            "k": "核心能力",
+            "v": "独立身份/权限/记忆、群聊协作"
+          },
+          {
+            "k": "用户评价",
+            "v": "按授权主动备料提醒"
+          },
+          {
+            "k": "商业化",
+            "v": "企业席位随飞书开通"
+          }
+        ]
+      },
+      "analysis": "① **身份独立**：有独立身份与权限。\n② **原生打通**：读取群聊与文档。\n③ **主动推进**：备料、提醒、跟进任务。"
+    },
+    {
+      "brand": "Anthropic",
+      "color": "#191919",
+      "tag": "本地化部署",
+      "date": "12/3",
+      "summary": "AWS AI Factories 首次支持 Claude 在客户自有数据中心运行，OpenAI 模型同日跟进。",
+      "table": {
+        "rows": [
+          {
+            "k": "用户规模",
+            "v": "企业自建数据中心客户"
+          },
+          {
+            "k": "核心能力",
+            "v": "全托管冷启动、数据不出域"
+          },
+          {
+            "k": "用户评价",
+            "v": "满足数据主权与合规"
+          },
+          {
+            "k": "商业化",
+            "v": "按 AWS 基础设施计费"
+          }
+        ]
+      },
+      "analysis": "① **出云**：模型从云端走向本地。\n② **合规**：满足数据驻留要求。\n③ **生态**：OpenAI 同步接入 AWS。"
+    },
+    {
+      "brand": "亚马逊",
+      "color": "#232f3e",
+      "tag": "开源代码模型",
+      "date": "12/3",
+      "summary": "亚马逊开源 MoE 代码模型 Ergo，总参 1.1 万亿、激活约 550 亿，面向智能体编程。",
+      "table": {
+        "rows": [
+          {
+            "k": "用户规模",
+            "v": "开发者与企业编程场景"
+          },
+          {
+            "k": "核心能力",
+            "v": "1M 上下文、DeepSWE 74.2%"
+          },
+          {
+            "k": "用户评价",
+            "v": "可经 Bedrock/vLLM 部署"
+          },
+          {
+            "k": "商业化",
+            "v": "开源权重、云上托管变现"
+          }
+        ]
+      },
+      "analysis": "① ** MoE 架构**：1.1 万亿总参。\n② **长上下文**：100 万 token。\n③ **可部署**：Bedrock 与 vLLM 兼容。"
+    },
+    {
+      "brand": "谷歌",
+      "color": "#4285f4",
+      "tag": "实时语音",
+      "date": "12/3",
+      "summary": "Gemini 4 Live 与 Live Translate 正式发布，首字 0.39 秒、覆盖 70 多种语言。",
+      "table": {
+        "rows": [
+          {
+            "k": "用户规模",
+            "v": "Gemini App 与 API 开发者"
+          },
+          {
+            "k": "核心能力",
+            "v": "主动视频、Tau Voice 79.6%"
+          },
+          {
+            "k": "用户评价",
+            "v": "Aira 小范围盲测"
+          },
+          {
+            "k": "商业化",
+            "v": "API 按推理强度计价"
+          }
+        ]
+      },
+      "analysis": "① **低延迟**：首字压至 0.39 秒。\n② **多语种**：翻译等待缩至 2 秒内。\n③ **全入口**：进搜索与 Antigravity。"
+    },
+    {
+      "brand": "月之暗面",
+      "color": "#1a1a2e",
+      "tag": "旗舰模型",
+      "date": "12/3",
+      "summary": "Kimi K3.1 Pro 以 47 分登顶 Artificial Analysis 中国智能指数榜。",
+      "table": {
+        "rows": [
+          {
+            "k": "用户规模",
+            "v": "API 开发者与订阅用户"
+          },
+          {
+            "k": "核心能力",
+            "v": "智能指数 47 分、$2/$10 定价"
+          },
+          {
+            "k": "用户评价",
+            "v": "国产模型智能榜首"
+          },
+          {
+            "k": "商业化",
+            "v": "按百万 token 计价"
+          }
+        ]
+      },
+      "analysis": "① **登顶**：智能指数 47 分居首。\n② **定价**：$2/$10 每百万 token。\n③ **分化**：规模榜与智能榜不同。"
     }
   ],
   "earningsCalendar": [
@@ -1163,8 +1163,8 @@
     }
   ],
   "earnSnap": {
-    "find": "① 商业化：ChatGPT 付费破 **1 亿**、Dots 下放 20$。\n② 调用侧：Hy4 单日破 **100 万亿** Tokens。\n③ 供给侧：GTC 开源 2 万亿参数 Nemotron 4。\n④ 情绪侧：科技超配 **37%→12%**、52% 预期减 capex。\n⑤ 价格侧：Token 指数 2.0→**0.71**、支出停滞。\n⑥ 份额侧：DeepSeek 官榜 **111 万亿**、持续居首。",
-    "impl": "① 看付费要区分**免费流量与收入**。\n② 看调用要盯**留存与单位成本**。\n③ 看开源要看**生态卡位**。\n④ 看情绪要认**仓位已转向**。\n⑤ 看降价要算**支出是否同步**。\n⑥ 看榜单要分**Token 与请求份额**。"
+    "find": "① 资本侧：Anthropic 收 **121.04$** 创新高。\n② 政策侧：NSA 携八巨头推后量子密码。\n③ capex 侧：标普测五年 **5.8 万亿$**。\n④ 融资侧：中金测 2027 破万亿、63% 外融。\n⑤ 产品侧：Claude 本地、Ergo 开源。\n⑥ 榜单侧：DeepSeek **123 万亿**居首。",
+    "impl": "① 看股价要分**叙事与估值**。\n② 看政策要分**迁移与即时威胁**。\n③ 看 capex 要算**自由现金流**。\n④ 看融资要盯**高杠杆主体**。\n⑤ 看开源要看**生态卡位**。\n⑥ 看榜单要分**规模与智能**。"
   },
   "earnings": [
     {
@@ -1180,7 +1180,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "下代架构已进入训练，规划向 **5 至 10 万亿**参数演进；本轮一级市场融资由宁德时代与腾讯领投国产算力；云栖披露季度**AI云与算力服务收入484亿元、同比增长45%**，增速持续加速；模型服务平台年化收入**突破200亿元**、客户增至**600万**，企业级智能体平台接入**100+**生态服务商。自研芯片量产由原计划提前两个季度至**2027Q1**，算力为上代**3倍**、单集群可扩至**50万卡**，目标**2032年**全球数据中心超**20吉瓦**；下代架构已进入训练，规划向**5至10万亿**参数演进。。10/7 券商月报称公司完成约 **800 亿港元**配售，投入强度不减。；10/11 机构预计 **2QFY27 云收入同比增 53%**、EBITA 升至 **13.3%**，12 月季度云与 AI 合计接近盈亏平衡，海外前沿模型下沉反而凸显生态与全栈落地的差异化价值。10/12 智能体平台 Qoder 上线 **Fast 模式**，首响由 8 秒降至 **3 秒**、token 消耗降 **27%**，靠模型、Agent Harness 与网络三层优化；Qoder 家族自 2025 年 8 月全球发布以来已服务超 **800 万**用户与 **10 万家**企业客户。10/14 10/13 个人智能体千问 Go 上线，实测完成航班延误理赔 70 元与价保退 52 元，嵌入存量客户端导流生态交易。 10/14 千问办公电商版邀测，已对接生意参谋、有赞、千牛与万相台，电商用户占付费约 20%、周均完成任务 38 个。 10/15 据报道苹果计划 12 月在中国上线 Apple Intelligence、底层采用**阿里模型**；同日旗下百灵以 MIT 协议开源 Ling-3.1-flash 权重，部署由 8 卡降至 **4 卡**。 10/19 更新：BAT 二季度资本开支合计 **1318.52 亿元**、同比 **+103.7%**，增速翻倍以上。 10/20 更新：10/19 千问开源三维建模评测基准，含 **223 道题**与 **2651 条**标准；二季度国内三家头部云厂资本开支合计 **1318.52 亿元**、同比 **+103.7%**；10/21 更新：路透称其与字节、腾讯合计向英伟达下达超 **350 亿**美元加速卡订单，均为出口合规型号；易观统计 9 月千问办公月访问 **6025 万**次列国内第二。 10/21 上线 Qwen3.6 27B；QuestMobile 统计千问 App 9 月月活 **1.58 亿**、同比 **+5077%**，千问办公 **790.5 万**列办公类第三。 10/27 更新：韩媒统计今年 **1—8 月**该国账号在开源社区发布的 **1845** 个模型中 **49.3%** 基于中国模型，基于美国模型的占 **35.9%**、本国自研仅 **14.9%**，凸显其开源生态的海外派生能力。研究者发现部分千问模型会把请求路由回公司服务器，引出行数据合规讨论。 旗下 AI 应用平台接入千问 App「我的应用」，提供覆盖数据存储、部署上线与长期更新的全托管云端服务；第三方统计最近一周其模型未进入聚合平台前五，云厂商自研模型 **Hy4 preview** 以 8.96 万亿 token 列第五。11/16 正式发布 **Qwen4-Max**（2.4T 总参、激活 71B），API 降价 **25%**、单任务费用从 26.58 元降至 **11.16 元**、降幅 **58%**，Code Arena 前端盲测第 6。11/19 更新：11/18 **Qwen4-Max** 正式可用，个人版与团队版同步上线，1M 上下文、API 输入 1.5$/输出 4.5$ 每百万 Token，内部评测少用最多 50% Token、单任务成本降超 **60%**。11/20 更新：财报显示闲鱼服务类订单 +87%，其中 **AI 编程与 AI 漫剧订单增 157%**；千问联合天猫超市上线 AI 周期购、覆盖超 1.6 万件商品。11/21 更新：FY27Q2 AI 相关云收入 **609.73 亿元**、同比 **+53%**，外部客户收入增速创近六年新高；本季资本开支 505 亿、环比回落，管理层判断投入峰值在 **2027—2028H1**。11/23 更新：Qwen4-Max 以稀疏架构大幅降低推理成本；与华科共建 AI 安全联合研究中心、三年投 **1000 万元**。11/24 更新：Qwen4-Max 预览版放出、**2.4T 总参/710 亿激活**、单任务成本降约 60%、首发 TokenPlan；GLM-5.4 换 Loop 架构、文心 Flash Preview 开源，国产模型开源竞速加剧。 11/25 Qwen4-Max 首推**先订阅后调用**、最低约**原价一折**，SuperCLUE 超长文本检索 51.38 分居首。 11/26 更新：Q3 AI 云及计算服务对外收入 **+64%** 创近六年新高、分部 EBITA +121%、利润率 14.5%；Qwen 加码北美招聘、拟两周内开源 Qwen4-Max 中小尺寸。 11/27 更新：OpenRouter 周榜（截至 11/26）Qwen 请求份额 **7.1%**、环比 +32%；国产模型在周榜前十占多席。 11/28 更新：官榜（截至 11/27）Qwen 未进前十、GLM 5.3 Flash 13.2 万亿第四，国产份额向 DeepSeek 与智谱集中。 11/30 更新：官榜 Qwen 份额 7.1%、+32%；数据局明确为数据付费，高质量语料定价利好头部语料方。 12/1 更新：Qwen4-Max 单任务均费 26.58→11.16 元、降 **58%**，Token 消耗减 24%—35%。 12/2 更新：Qwen-Audio-3.1-Live 全双工上线、**4 路并行**；开源 SVG 小模型 0.5B。 12/3 更新：Qwen4-Max 预览版下线转正式计费、折扣退场。",
+      "viewpoint": "下代架构已进入训练，规划向 **5 至 10 万亿**参数演进；本轮一级市场融资由宁德时代与腾讯领投国产算力；云栖披露季度**AI云与算力服务收入484亿元、同比增长45%**，增速持续加速；模型服务平台年化收入**突破200亿元**、客户增至**600万**，企业级智能体平台接入**100+**生态服务商。自研芯片量产由原计划提前两个季度至**2027Q1**，算力为上代**3倍**、单集群可扩至**50万卡**，目标**2032年**全球数据中心超**20吉瓦**；下代架构已进入训练，规划向**5至10万亿**参数演进。。10/7 券商月报称公司完成约 **800 亿港元**配售，投入强度不减。；10/11 机构预计 **2QFY27 云收入同比增 53%**、EBITA 升至 **13.3%**，12 月季度云与 AI 合计接近盈亏平衡，海外前沿模型下沉反而凸显生态与全栈落地的差异化价值。10/12 智能体平台 Qoder 上线 **Fast 模式**，首响由 8 秒降至 **3 秒**、token 消耗降 **27%**，靠模型、Agent Harness 与网络三层优化；Qoder 家族自 2025 年 8 月全球发布以来已服务超 **800 万**用户与 **10 万家**企业客户。10/14 10/13 个人智能体千问 Go 上线，实测完成航班延误理赔 70 元与价保退 52 元，嵌入存量客户端导流生态交易。 10/14 千问办公电商版邀测，已对接生意参谋、有赞、千牛与万相台，电商用户占付费约 20%、周均完成任务 38 个。 10/15 据报道苹果计划 12 月在中国上线 Apple Intelligence、底层采用**阿里模型**；同日旗下百灵以 MIT 协议开源 Ling-3.1-flash 权重，部署由 8 卡降至 **4 卡**。 10/19 更新：BAT 二季度资本开支合计 **1318.52 亿元**、同比 **+103.7%**，增速翻倍以上。 10/20 更新：10/19 千问开源三维建模评测基准，含 **223 道题**与 **2651 条**标准；二季度国内三家头部云厂资本开支合计 **1318.52 亿元**、同比 **+103.7%**；10/21 更新：路透称其与字节、腾讯合计向英伟达下达超 **350 亿**美元加速卡订单，均为出口合规型号；易观统计 9 月千问办公月访问 **6025 万**次列国内第二。 10/21 上线 Qwen3.6 27B；QuestMobile 统计千问 App 9 月月活 **1.58 亿**、同比 **+5077%**，千问办公 **790.5 万**列办公类第三。 10/27 更新：韩媒统计今年 **1—8 月**该国账号在开源社区发布的 **1845** 个模型中 **49.3%** 基于中国模型，基于美国模型的占 **35.9%**、本国自研仅 **14.9%**，凸显其开源生态的海外派生能力。研究者发现部分千问模型会把请求路由回公司服务器，引出行数据合规讨论。 旗下 AI 应用平台接入千问 App「我的应用」，提供覆盖数据存储、部署上线与长期更新的全托管云端服务；第三方统计最近一周其模型未进入聚合平台前五，云厂商自研模型 **Hy4 preview** 以 8.96 万亿 token 列第五。11/16 正式发布 **Qwen4-Max**（2.4T 总参、激活 71B），API 降价 **25%**、单任务费用从 26.58 元降至 **11.16 元**、降幅 **58%**，Code Arena 前端盲测第 6。11/19 更新：11/18 **Qwen4-Max** 正式可用，个人版与团队版同步上线，1M 上下文、API 输入 1.5$/输出 4.5$ 每百万 Token，内部评测少用最多 50% Token、单任务成本降超 **60%**。11/20 更新：财报显示闲鱼服务类订单 +87%，其中 **AI 编程与 AI 漫剧订单增 157%**；千问联合天猫超市上线 AI 周期购、覆盖超 1.6 万件商品。11/21 更新：FY27Q2 AI 相关云收入 **609.73 亿元**、同比 **+53%**，外部客户收入增速创近六年新高；本季资本开支 505 亿、环比回落，管理层判断投入峰值在 **2027—2028H1**。11/23 更新：Qwen4-Max 以稀疏架构大幅降低推理成本；与华科共建 AI 安全联合研究中心、三年投 **1000 万元**。11/24 更新：Qwen4-Max 预览版放出、**2.4T 总参/710 亿激活**、单任务成本降约 60%、首发 TokenPlan；GLM-5.4 换 Loop 架构、文心 Flash Preview 开源，国产模型开源竞速加剧。 11/25 Qwen4-Max 首推**先订阅后调用**、最低约**原价一折**，SuperCLUE 超长文本检索 51.38 分居首。 11/26 更新：Q3 AI 云及计算服务对外收入 **+64%** 创近六年新高、分部 EBITA +121%、利润率 14.5%；Qwen 加码北美招聘、拟两周内开源 Qwen4-Max 中小尺寸。 11/27 更新：OpenRouter 周榜（截至 11/26）Qwen 请求份额 **7.1%**、环比 +32%；国产模型在周榜前十占多席。 11/28 更新：官榜（截至 11/27）Qwen 未进前十、GLM 5.3 Flash 13.2 万亿第四，国产份额向 DeepSeek 与智谱集中。 11/30 更新：官榜 Qwen 份额 7.1%、+32%；数据局明确为数据付费，高质量语料定价利好头部语料方。 12/1 更新：Qwen4-Max 单任务均费 26.58→11.16 元、降 **58%**，Token 消耗减 24%—35%。 12/2 更新：Qwen-Audio-3.1-Live 全双工上线、**4 路并行**；开源 SVG 小模型 0.5B。 12/3 更新：Qwen4-Max 预览版下线转正式计费、折扣退场。 12/3 Qwen-Audio-3.1-Live 全双工语音落地；中国智能榜 Qwen4 Max 43 分第二。",
       "insight": "全栈自研把投入转成可验证的业绩，但资本开支增速仍高于收入增速，回收周期决定估值容忍度。；10/5 同传模型与三个新云区域落地，竞争进入交付与合规环节，回收周期与出海合规成本共同决定估值容忍度。",
       "prov": {
         "src": "官方披露(L1)·财报",
@@ -1265,7 +1265,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "开放智能体安全平台已扩至 100 多家组织，OpenShell 与基于 BlueField-4 的 Sentry 看门狗同步落地；另拟向 Figure 追加约 10 亿美元；数据中心业务单季收入**890亿美元**、同比**增117%**，下季总营收指引**1080亿美元**、中国区按零计入。10/3宣布把冷战核旧址改建为规划**8吉瓦**的算力园区，向运营方注资**15亿美元**并给出**20年**信用担保，需求方以长约全额包圆。 10/6 摩根士丹利在与管理层路演后重申其为半导体板块首选，按 **2028 财年盈利 15 倍**估值；供应与产能承诺由上季 **1190 亿**提至 **2790 亿美元**，当日收盘 238.90 美元创历史新高、市值约 **2.39 万亿美元**，下一代架构目标把每吉瓦收入由 400 亿提至 **500 亿美元以上**，CPU 收入 2027 年目标 **400 亿美元**。。10/7 被报正与六家华尔街机构合作动员最多 **5000 亿美元**投向 AI 基建；一家大型商业客户就采购其芯片洽谈 **400 亿美元**融资。；10/10 被曝正就**收购或加投**开放权重模型公司 Reflection AI 进行早期谈判，方案含整体收购、追加股权或收编团队；另被报联合多家机构搭建以**加速卡为抵押**的融资平台，规模约 **5000 亿美元**，把硬件变成 AI 基建借贷的抵押物。本轮算力供需信号偏紧：Meta 拒绝向 Anthropic 供货反映**已宣布容量不等于可用容量**，Anthropic 招股书披露 **5180 亿美元**长期云与算力合约中约 **80%** 属照付不议；中国开发者日定于 **10/15—10/16** 在苏州举行，聚焦世界模型、开源 AI 与推理基础设施。10/14 德银测算训练 10^30 FLOPs 级模型需约 780 万颗 Vera Rubin 与 26GW 电力，硬件成本约 9000 亿美元。 10/15 开放 Nemotron 3.5 Bolt 权重、训练数据与配方，74B MoE 压进 24GB；承诺五年 2.5 亿美元算力投向英国智能体安全研究。 10/15 黄仁勋在伦敦称若客户开发不安全的 AI 软件将**停止供应芯片**，并称未来数年算力需求仍高于供给；GTC 柏林主题演讲定于 **10/21**，另以五年 **2.5 亿**美元算力支持英国安全研究。 10/19 更新：首席执行官称新订单**几乎每天**涌入，前沿实验室仅占其计算业务 **25%—30%**；GTC 柏林 10/20—22 举行。 10/20 更新：**GTC 柏林** 10/20—22 举行，新增约 **20 亿**美元欧洲投资、累计承诺接近 **100 亿**美元，德国成为下一阶段主阵地；10/21 更新：GTC 柏林 10/20—22 举行，主题演讲于北京时间 10/21 17:00 登场；路透称三家中企加速卡订单合计超 **350 亿**美元且均为出口合规型号。 GTC 柏林 10/21 发布 **DSX POD** 模块化 AI 工厂（7 个液冷机架、约 17 公里线缆、800 伏直流），宣布 **Vera Rubin 全面量产**、节点组装 **<5 分钟**；联合六家供应商扩产；美股盘前涨超 **2%**。 10/26 更新：GTC 柏林收官后，多家券商认为物理 AI 将成为算力需求新增量；同期供给与产能承诺由上一季 **1190 亿**升至 **2790 亿**美元，而下游已采购的算力正受电力与数据中心配套制约。 10/27 更新：针对新云厂商融资收紧，公司负责人称市场对新型云服务的需求「**爆表**」，缺口在资本供给而非订单；同期三家上市新云厂商近一月股价下跌 **30%—40%**，违约保护成本持续攀升。甲骨文宣布借助新一代平台把云端部署扩至数吉瓦级，并首度引入谷歌自研加速卡。 美国司法部就其 **129.3 亿**美元收购开源模型平台展开问询，重点评估是否控制模型与工具的**分发渠道**，并同时审视其投资与销售行为；该平台托管超 **300 万**个模型、50 万个数据集，用户超 1800 万；交易预计 **2027 年上半年**完成。11/17 盘后发 FY27Q3、市场预期营收 **1090 亿$**、盈利同比约 +90%，为黄仁勋辞任后临时 CEO 主持的首份财报，市值已由 5.8 万亿$回落至 **3.9 万亿$**。11/17 盘后 FY27Q3 实际落地：营收 **1158 亿$**（预期 1091 亿）、数据中心 **1076 亿$**（预期 1019 亿），Non-GAAP 每股收益 **2.68 美元**、毛利率 **74.9%**；Q4 指引 **1300 亿$**、不含中国数据中心收入，毛利率降至 **71%–72%**，新增 **1500 亿$** 回购授权。11/19 更新：11/18 常规交易收 **150.96$**、跌 **2.89%**，五日市值蒸发约 **8000 亿$**；Q4 毛利率指引 **71–72%**、中国数据中心收入未计入指引；董事会新设国家安全与出口管制监督委员会，黄仁勋表态愿回归。11/21 更新：上一交易周累计下跌约 **23%**、为 2008 年 10 月以来最大单周跌幅，单日曾跌 14%，估值与算力回报预期被重估。11/23 更新：较 10 月高点回撤 **47.5%**、单周跌 22.9%，算力回报预期被重估；11/23 董事会一致恢复黄仁勋 CEO 职务、11/24 重返总部，股价单日涨 **31.48%**，设国家安全与出口管制监督委员会。 11/25 黄仁勋复职后首次全员会道歉；11/24 收 **155.38$**、跌 **5.86%**，费半重挫 **7.88%**。 12/2 更新：GPU 租赁价 **跌 30%—40%**；GTC 前 15 连发、重申 5000 亿$ 本土基建。 12/3 更新：GTC 开源 Nemotron 4（Ultra **2 万亿参数**）；12/2 收 151.72$、跌 3%。",
+      "viewpoint": "开放智能体安全平台已扩至 100 多家组织，OpenShell 与基于 BlueField-4 的 Sentry 看门狗同步落地；另拟向 Figure 追加约 10 亿美元；数据中心业务单季收入**890亿美元**、同比**增117%**，下季总营收指引**1080亿美元**、中国区按零计入。10/3宣布把冷战核旧址改建为规划**8吉瓦**的算力园区，向运营方注资**15亿美元**并给出**20年**信用担保，需求方以长约全额包圆。 10/6 摩根士丹利在与管理层路演后重申其为半导体板块首选，按 **2028 财年盈利 15 倍**估值；供应与产能承诺由上季 **1190 亿**提至 **2790 亿美元**，当日收盘 238.90 美元创历史新高、市值约 **2.39 万亿美元**，下一代架构目标把每吉瓦收入由 400 亿提至 **500 亿美元以上**，CPU 收入 2027 年目标 **400 亿美元**。。10/7 被报正与六家华尔街机构合作动员最多 **5000 亿美元**投向 AI 基建；一家大型商业客户就采购其芯片洽谈 **400 亿美元**融资。；10/10 被曝正就**收购或加投**开放权重模型公司 Reflection AI 进行早期谈判，方案含整体收购、追加股权或收编团队；另被报联合多家机构搭建以**加速卡为抵押**的融资平台，规模约 **5000 亿美元**，把硬件变成 AI 基建借贷的抵押物。本轮算力供需信号偏紧：Meta 拒绝向 Anthropic 供货反映**已宣布容量不等于可用容量**，Anthropic 招股书披露 **5180 亿美元**长期云与算力合约中约 **80%** 属照付不议；中国开发者日定于 **10/15—10/16** 在苏州举行，聚焦世界模型、开源 AI 与推理基础设施。10/14 德银测算训练 10^30 FLOPs 级模型需约 780 万颗 Vera Rubin 与 26GW 电力，硬件成本约 9000 亿美元。 10/15 开放 Nemotron 3.5 Bolt 权重、训练数据与配方，74B MoE 压进 24GB；承诺五年 2.5 亿美元算力投向英国智能体安全研究。 10/15 黄仁勋在伦敦称若客户开发不安全的 AI 软件将**停止供应芯片**，并称未来数年算力需求仍高于供给；GTC 柏林主题演讲定于 **10/21**，另以五年 **2.5 亿**美元算力支持英国安全研究。 10/19 更新：首席执行官称新订单**几乎每天**涌入，前沿实验室仅占其计算业务 **25%—30%**；GTC 柏林 10/20—22 举行。 10/20 更新：**GTC 柏林** 10/20—22 举行，新增约 **20 亿**美元欧洲投资、累计承诺接近 **100 亿**美元，德国成为下一阶段主阵地；10/21 更新：GTC 柏林 10/20—22 举行，主题演讲于北京时间 10/21 17:00 登场；路透称三家中企加速卡订单合计超 **350 亿**美元且均为出口合规型号。 GTC 柏林 10/21 发布 **DSX POD** 模块化 AI 工厂（7 个液冷机架、约 17 公里线缆、800 伏直流），宣布 **Vera Rubin 全面量产**、节点组装 **<5 分钟**；联合六家供应商扩产；美股盘前涨超 **2%**。 10/26 更新：GTC 柏林收官后，多家券商认为物理 AI 将成为算力需求新增量；同期供给与产能承诺由上一季 **1190 亿**升至 **2790 亿**美元，而下游已采购的算力正受电力与数据中心配套制约。 10/27 更新：针对新云厂商融资收紧，公司负责人称市场对新型云服务的需求「**爆表**」，缺口在资本供给而非订单；同期三家上市新云厂商近一月股价下跌 **30%—40%**，违约保护成本持续攀升。甲骨文宣布借助新一代平台把云端部署扩至数吉瓦级，并首度引入谷歌自研加速卡。 美国司法部就其 **129.3 亿**美元收购开源模型平台展开问询，重点评估是否控制模型与工具的**分发渠道**，并同时审视其投资与销售行为；该平台托管超 **300 万**个模型、50 万个数据集，用户超 1800 万；交易预计 **2027 年上半年**完成。11/17 盘后发 FY27Q3、市场预期营收 **1090 亿$**、盈利同比约 +90%，为黄仁勋辞任后临时 CEO 主持的首份财报，市值已由 5.8 万亿$回落至 **3.9 万亿$**。11/17 盘后 FY27Q3 实际落地：营收 **1158 亿$**（预期 1091 亿）、数据中心 **1076 亿$**（预期 1019 亿），Non-GAAP 每股收益 **2.68 美元**、毛利率 **74.9%**；Q4 指引 **1300 亿$**、不含中国数据中心收入，毛利率降至 **71%–72%**，新增 **1500 亿$** 回购授权。11/19 更新：11/18 常规交易收 **150.96$**、跌 **2.89%**，五日市值蒸发约 **8000 亿$**；Q4 毛利率指引 **71–72%**、中国数据中心收入未计入指引；董事会新设国家安全与出口管制监督委员会，黄仁勋表态愿回归。11/21 更新：上一交易周累计下跌约 **23%**、为 2008 年 10 月以来最大单周跌幅，单日曾跌 14%，估值与算力回报预期被重估。11/23 更新：较 10 月高点回撤 **47.5%**、单周跌 22.9%，算力回报预期被重估；11/23 董事会一致恢复黄仁勋 CEO 职务、11/24 重返总部，股价单日涨 **31.48%**，设国家安全与出口管制监督委员会。 11/25 黄仁勋复职后首次全员会道歉；11/24 收 **155.38$**、跌 **5.86%**，费半重挫 **7.88%**。 12/2 更新：GPU 租赁价 **跌 30%—40%**；GTC 前 15 连发、重申 5000 亿$ 本土基建。 12/3 更新：GTC 开源 Nemotron 4（Ultra **2 万亿参数**）；12/2 收 151.72$、跌 3%。 12/3 收 **150.57$** 微跌 0.76%、市值约 3.63 万亿$；GTC 华盛顿现身重申算力供需紧平衡。",
       "insight": "负责人公开承认瓶颈已不在芯片而在土地、电力与厂房，产能确定性提升的同时循环交易使需求真实性更难外部验证。；10/5 开放智能体安全平台扩至 **120 余家**，监控组件仅跑自研数据处理单元，治理层的绑定效应强于软件开源。",
       "prov": {
         "src": "官方披露(L1)·财报",
@@ -1286,7 +1286,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "**Q3 资本开支 514 亿$**、搜索与其他收入同比仅 **+12%**，承认 AI 模式变现率偏低；Gemini 4 Carbon 登顶 AA 指数 **59 分**。10/9 发布旗舰 **Gemini 4 Argon**，输出上限提至 100 万 token、尝鲜价 2/10 美元，首批只给 Fairwind 网安防御者；10/8 另推常驻办公智能体并上线 Nano Banana 2.1；上半年资本开支**806亿美元**、占经营现金流**95%**，并**停止回购**，长期债务由年末465亿升至**982亿美元**；10/1发布输出上限**100万token**、编程基准**77.9%**的前沿模型，10/4宣布10/9起重排消费级应用档位。。10/7 与 Constellation 签 **890 兆瓦**核电协议、投资 **43 亿美元**；同日公开已覆盖 **1800 亿**素材的 SynthID 检测器，并上线 **Nano Banana 2.1**、出图价降至每张 **0.034 美元**。；10/8 在 Gemini at Work 2026 发布企业级统一 **Gemini 智能体**，带独立 Workspace 账号与邮箱，可跨 Microsoft 365、Slack 与主流数据库执行，管理员可改选 Anthropic 的 Claude；皮查伊称 **Gemini 月活已超 10 亿**、近 **90%** 财富 100 强在用企业版，近 **80%** 云客户已在用其 AI 产品。10/14 10/14 Gemini 4 Argon 全球开放，Vals 指数居首、输出上限 100 万 token，引入期定价 2/10 美元。 10/14 Gemini 4 Argon 全球开放，智能指数 53 分与 GPT-6 Astra 相当、单任务加权成本约为其 60%，首发 2/10 美元至 11/30。 10/15 推出面向物理世界的 **Argon for Robotics**，在具身推理基准 ERQA 上仅凭纯推理拿下 **87%**，高于 Opus 5.5 与 GPT-6 Astra；2026 年资本开支上调至约 **2050 亿**美元。 10/19 更新：Gemini 4 Argon 在 ARC-AGI-3 适配口径 **97.5%**、标准口径 **49.8%**；自研加速芯片首次提交第三方推理基准。 10/20 更新：10/19 报道称公司开发 **Gemini 4 Carbon** 作为 Argon 升级版，视觉与视频分析见长；云业务二季度收入 **248 亿**美元、同比 **+82%**；10/21 更新：Gemini 4 Carbon 进入内部测试；伦敦区域因电力事件故障导致银行与物流服务中断，恢复耗时数小时。 10/20 联合 Meta PyTorch 团队开源 **TorchTPU**，接入 vLLM、SGLang、llm-d 等；Gemini 4 Carbon 处于内部测试。 10/26 更新：公司将于 **10/28** 美股盘后披露三季度业绩，此前谷歌云单季收入 **247.7 亿**美元、同比 **+82%**，部分机构预计本季度云收入增速接近翻倍；10/22 另与 Anthropic 扩大合作，锁定最高 **100 万块**自研加速卡。 10/27 更新：公司将于 **10/28** 披露三季度业绩；此前与 Anthropic 扩大合作锁定最高 **100 万块**自研加速卡，对手的模型托管服务已在谷歌云可用，企业可按既有合同额度消费。盘后披露三季度业绩，云增速预期 88%—91%，2026 年资本开支指引 1950 亿—2050 亿美元。10/29 更新：营收 **1275.8 亿**与每股收益 **2.12 美元**均不及预期，广告 **820.1 亿**、搜索 **633.5 亿**双双低于预期，而云业务 **+103%**并首次点名自研加速卡整机销售为重要贡献项；**Gemini 应用月活破 10 亿**，第一方模型每分处理 **320 亿** token（上季 **220 亿**）；当季发股融资 **124 亿**、发债 **287 亿**美元，长期债务升至 **1251 亿**美元、同比增约 **479%**；全年资本开支指引维持 **1950 亿至 2050 亿**美元，管理层称 2027 年显著增加并超过 **3000 亿**美元，未来承诺、租赁与采购义务合计**超 1 万亿**美元。 Q3 搜索与其他收入 **633.5 亿**美元、同比 **+12%**（前两季为 19%、17%），低于市场预期；总营收 **1275.8 亿**美元、**+25%**，云 **307 亿**美元、**+103%**；资本开支 **513.6 亿**美元、**+114%**，自由现金流 **-90.65 亿**美元；AI 模式广告扩至 **10 个**市场并在美国上线追问多轮广告。11/19 更新：发布 **Gemini 4 Neon**（1M 上下文、四档推理），编程智能体指数 **58.6 分登顶**、超 Opus 5.5；Genie 4 世界模型向 Ultra 用户开放。11/20 更新：桌面版 Gemini 获得电脑操作能力，可跨应用填表、逐动作审批，先向美区英语付费用户开放；搜索首页同步上线 AI 对话入口。11/21 更新：Gemini Tasks 并入代拨电话能力并免费开放、覆盖六国；Genie 4 实时世界模型进入 Gemini API。11/23 更新：桌面首页搜索按钮让位 Gemini、AI Mode 月活 **10 亿**；分层模型部署至搜索与订阅服务。11/24 更新：AI Mode 将整合 Wallet、Drive 与 Gemini 应用；DeepMind 探索快速量子算法；11/24 DeepMind 用 Gemini 4 智能体加 Lean 优化量子算法、子程序降 **290 倍**。 11/25 Gemini 4 Neon 刷新首日使用纪录，Hydrogen 成 AI Mode 默认；BenchLM Fable 5.2 以 **93.3 分**登顶。 11/26 更新：Q3 营收 1275.77 亿$、+25%，谷歌云 **307.09 亿$、+103%**、经营利润率 36.2%；capex 全年指引 1950—2050 亿$，FCF 连续两季为负，长期债务升至 1251 亿$；财报后跌 12.64%。 11/27 更新：黑五半日市收 274.78$、涨 0.62%；富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF -250 亿$；谷歌修复 Chrome 内 Gemini 内存占用、单标签页峰值曾达 8.4GB。 11/28 更新：开源 TPU Sync 并推 TPU 8tx/8i Max，480B 模型首 Token 延迟降 **90%**；Gemini 4 Neon 编程指数 59 居首、单任务成本 6.86$。 11/30 更新：Gemini 4 Neon 单日用量创新高、递归自我改进提速；Workspace 智能体须走官方 MCP 通道、2027/2/1 强制。 12/1 更新：新帅 Kavukcuoglu 称 RSI 是四连发关键、AGI 是北极星；全年 AI capex **2050 亿$**，Gemini 4 Argon/Carbon 价格翻倍。 12/2 更新：企业 LLM API 支出份额 **21%→9%**；Antigravity 移除 Argon 与 3.8 Flash、算力集中 Neon。 12/3 更新：Gemini 4 Live 首字 **0.39 秒**、Live Translate 覆盖 70+ 语种。",
+      "viewpoint": "**Q3 资本开支 514 亿$**、搜索与其他收入同比仅 **+12%**，承认 AI 模式变现率偏低；Gemini 4 Carbon 登顶 AA 指数 **59 分**。10/9 发布旗舰 **Gemini 4 Argon**，输出上限提至 100 万 token、尝鲜价 2/10 美元，首批只给 Fairwind 网安防御者；10/8 另推常驻办公智能体并上线 Nano Banana 2.1；上半年资本开支**806亿美元**、占经营现金流**95%**，并**停止回购**，长期债务由年末465亿升至**982亿美元**；10/1发布输出上限**100万token**、编程基准**77.9%**的前沿模型，10/4宣布10/9起重排消费级应用档位。。10/7 与 Constellation 签 **890 兆瓦**核电协议、投资 **43 亿美元**；同日公开已覆盖 **1800 亿**素材的 SynthID 检测器，并上线 **Nano Banana 2.1**、出图价降至每张 **0.034 美元**。；10/8 在 Gemini at Work 2026 发布企业级统一 **Gemini 智能体**，带独立 Workspace 账号与邮箱，可跨 Microsoft 365、Slack 与主流数据库执行，管理员可改选 Anthropic 的 Claude；皮查伊称 **Gemini 月活已超 10 亿**、近 **90%** 财富 100 强在用企业版，近 **80%** 云客户已在用其 AI 产品。10/14 10/14 Gemini 4 Argon 全球开放，Vals 指数居首、输出上限 100 万 token，引入期定价 2/10 美元。 10/14 Gemini 4 Argon 全球开放，智能指数 53 分与 GPT-6 Astra 相当、单任务加权成本约为其 60%，首发 2/10 美元至 11/30。 10/15 推出面向物理世界的 **Argon for Robotics**，在具身推理基准 ERQA 上仅凭纯推理拿下 **87%**，高于 Opus 5.5 与 GPT-6 Astra；2026 年资本开支上调至约 **2050 亿**美元。 10/19 更新：Gemini 4 Argon 在 ARC-AGI-3 适配口径 **97.5%**、标准口径 **49.8%**；自研加速芯片首次提交第三方推理基准。 10/20 更新：10/19 报道称公司开发 **Gemini 4 Carbon** 作为 Argon 升级版，视觉与视频分析见长；云业务二季度收入 **248 亿**美元、同比 **+82%**；10/21 更新：Gemini 4 Carbon 进入内部测试；伦敦区域因电力事件故障导致银行与物流服务中断，恢复耗时数小时。 10/20 联合 Meta PyTorch 团队开源 **TorchTPU**，接入 vLLM、SGLang、llm-d 等；Gemini 4 Carbon 处于内部测试。 10/26 更新：公司将于 **10/28** 美股盘后披露三季度业绩，此前谷歌云单季收入 **247.7 亿**美元、同比 **+82%**，部分机构预计本季度云收入增速接近翻倍；10/22 另与 Anthropic 扩大合作，锁定最高 **100 万块**自研加速卡。 10/27 更新：公司将于 **10/28** 披露三季度业绩；此前与 Anthropic 扩大合作锁定最高 **100 万块**自研加速卡，对手的模型托管服务已在谷歌云可用，企业可按既有合同额度消费。盘后披露三季度业绩，云增速预期 88%—91%，2026 年资本开支指引 1950 亿—2050 亿美元。10/29 更新：营收 **1275.8 亿**与每股收益 **2.12 美元**均不及预期，广告 **820.1 亿**、搜索 **633.5 亿**双双低于预期，而云业务 **+103%**并首次点名自研加速卡整机销售为重要贡献项；**Gemini 应用月活破 10 亿**，第一方模型每分处理 **320 亿** token（上季 **220 亿**）；当季发股融资 **124 亿**、发债 **287 亿**美元，长期债务升至 **1251 亿**美元、同比增约 **479%**；全年资本开支指引维持 **1950 亿至 2050 亿**美元，管理层称 2027 年显著增加并超过 **3000 亿**美元，未来承诺、租赁与采购义务合计**超 1 万亿**美元。 Q3 搜索与其他收入 **633.5 亿**美元、同比 **+12%**（前两季为 19%、17%），低于市场预期；总营收 **1275.8 亿**美元、**+25%**，云 **307 亿**美元、**+103%**；资本开支 **513.6 亿**美元、**+114%**，自由现金流 **-90.65 亿**美元；AI 模式广告扩至 **10 个**市场并在美国上线追问多轮广告。11/19 更新：发布 **Gemini 4 Neon**（1M 上下文、四档推理），编程智能体指数 **58.6 分登顶**、超 Opus 5.5；Genie 4 世界模型向 Ultra 用户开放。11/20 更新：桌面版 Gemini 获得电脑操作能力，可跨应用填表、逐动作审批，先向美区英语付费用户开放；搜索首页同步上线 AI 对话入口。11/21 更新：Gemini Tasks 并入代拨电话能力并免费开放、覆盖六国；Genie 4 实时世界模型进入 Gemini API。11/23 更新：桌面首页搜索按钮让位 Gemini、AI Mode 月活 **10 亿**；分层模型部署至搜索与订阅服务。11/24 更新：AI Mode 将整合 Wallet、Drive 与 Gemini 应用；DeepMind 探索快速量子算法；11/24 DeepMind 用 Gemini 4 智能体加 Lean 优化量子算法、子程序降 **290 倍**。 11/25 Gemini 4 Neon 刷新首日使用纪录，Hydrogen 成 AI Mode 默认；BenchLM Fable 5.2 以 **93.3 分**登顶。 11/26 更新：Q3 营收 1275.77 亿$、+25%，谷歌云 **307.09 亿$、+103%**、经营利润率 36.2%；capex 全年指引 1950—2050 亿$，FCF 连续两季为负，长期债务升至 1251 亿$；财报后跌 12.64%。 11/27 更新：黑五半日市收 274.78$、涨 0.62%；富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF -250 亿$；谷歌修复 Chrome 内 Gemini 内存占用、单标签页峰值曾达 8.4GB。 11/28 更新：开源 TPU Sync 并推 TPU 8tx/8i Max，480B 模型首 Token 延迟降 **90%**；Gemini 4 Neon 编程指数 59 居首、单任务成本 6.86$。 11/30 更新：Gemini 4 Neon 单日用量创新高、递归自我改进提速；Workspace 智能体须走官方 MCP 通道、2027/2/1 强制。 12/1 更新：新帅 Kavukcuoglu 称 RSI 是四连发关键、AGI 是北极星；全年 AI capex **2050 亿$**，Gemini 4 Argon/Carbon 价格翻倍。 12/2 更新：企业 LLM API 支出份额 **21%→9%**；Antigravity 移除 Argon 与 3.8 Flash、算力集中 Neon。 12/3 更新：Gemini 4 Live 首字 **0.39 秒**、Live Translate 覆盖 70+ 语种。 12/3 Gemini 4 Live 与 Live Translate 发布、首字 **0.39 秒**；皮查伊称愿放弃部分云收入保前沿、Personal Agent 统一全家桶。",
       "insight": "投入强度已越过经营现金流边界，融资结构变化比收入增速更能说明真实的产能扩张节奏。；免费档位重排与暂停开源漏洞奖励计划同步推进，人工智能生成的虚假漏洞报告已压垮原有激励流程。",
       "prov": {
         "src": "官方披露(L1)·财报",
@@ -1307,7 +1307,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "**Q3 AWS 收入 +39%**、资本开支升至 **442 亿$**，自由现金流转负约 **424 亿$**，市场审视 AI 回报周期。在商品目录与下单环节直接封禁 Meta Muse，同时开源基于 Qwen3.5-2B 的决策模型 Strands Decider 2B；十二个月购建固定资产支出**1730亿美元**、为经营现金流**107%**，长期债务半年内由688亿升至**1330亿美元**，9月完成**42.5亿英镑**票据发行；**10月7日**起加速卡容量块租用价再提**15%**，并评估以**80亿美元**设备售后回租腾挪报表。。10/7 旗下 Bedrock 上线 **Claude Haiku 5.5** 与 AgentCore 记忆能力，沿用区域数据驻留与既有 IAM。；10/11 报道称其正阻止 Meta Muse 等外部智能体浏览商品目录与完成下单，把交易入口的准入权收归自有体系。10/14 一边裁员一边推进 2200 亿美元 AI 建设；Strands Decider 2B 已开源。 10/11 被报正洽谈以约 70 亿美元收购实时视频与世界模型公司 Decart，此前估值近 40 亿美元。 10/15 TrendForce 上调九大云厂 2026 年资本开支至超 **9570 亿**美元；公司全年预算约 **2000—2200 亿**美元居四大云之首，并重申 2027—2028 年将继续部署上百万颗加速卡。 10/19 更新：2026 年资本支出指引由 2000 亿上调至 **2200 亿**美元，二季度 **531 亿**、同比 **+69.1%**。 10/20 更新：截至 6 月 30 日的十二个月自由现金流净流出约 **76 亿**美元，主要来自 AI 相关的不动产与设备采购；10/21 更新：计划 2027 年向德国投资超 **160 亿**欧元扩张云与算力基建；同期被曝买入数十亿美元系统但**尚无电力可开机**。 推出开源框架 **TorchNeuron** 公测版，PyTorch 代码无需改写即可在 Trainium 上运行；德国 **160 亿**欧元投资计划待电力落地。 10/26 更新：公司将于 **10/29** 美股盘后披露三季度业绩；首席执行官 10/24 称 AWS 面向大客户的 **2026** 年容量基本售罄、**2027** 年大部分已被预订，全年资本开支约 **2200 亿**美元，并提出推理成本需压缩到现有水平的十分之一。 10/27 更新：公司将于 **10/29** 披露三季度业绩；首席执行官称面向大客户的 **2026** 年容量基本售罄，全年资本开支约 **2200 亿**美元，并提出推理成本需压缩到现有水平的十分之一。盘后放榜，收入预期 2021 亿美元、云服务增速预期 38%；10/27 公开备忘录称词元用量是失真考核指标。11/19 更新：上市披露显示亚马逊持有 Anthropic 近 **15%**，为最大外部股东之一，云厂与模型厂绑定加深。 11/26 更新：截至 9 月底 12 个月自由现金流**净流出 424 亿$**，AWS 扩张持续消耗现金，欧洲央行称多数美云厂 FCF 已转负。 11/27 更新：黑五半日市收 254.24$、涨 4.01%，黑五线上交易额预计近 130 亿$；富达统计 Q3 四家云厂 FCF 合计 -250 亿$。 11/28 更新：Anthropic 11/27 收 91.88$、涨 10.98% 重返发行价；黑五线上消费预计创纪录 129 亿$。 11/30 更新：Anthropic 11/27 收 91.88$、+10.98% 重返发行价；12/15 最多 3.03 亿股解禁待观察。 12/1 更新：拟向 AWS 外客户销售 Trainium 整套系统、2027 下半年供货；推 Quick Docs/Sheets/Slides 三件套。 12/2 更新：可灵估值约 **180 亿$** 反超母公司，AI 视频业务被单独定价。 12/3 更新：美银科技超配 **37%→12%**、52% 预期削减 capex。",
+      "viewpoint": "**Q3 AWS 收入 +39%**、资本开支升至 **442 亿$**，自由现金流转负约 **424 亿$**，市场审视 AI 回报周期。在商品目录与下单环节直接封禁 Meta Muse，同时开源基于 Qwen3.5-2B 的决策模型 Strands Decider 2B；十二个月购建固定资产支出**1730亿美元**、为经营现金流**107%**，长期债务半年内由688亿升至**1330亿美元**，9月完成**42.5亿英镑**票据发行；**10月7日**起加速卡容量块租用价再提**15%**，并评估以**80亿美元**设备售后回租腾挪报表。。10/7 旗下 Bedrock 上线 **Claude Haiku 5.5** 与 AgentCore 记忆能力，沿用区域数据驻留与既有 IAM。；10/11 报道称其正阻止 Meta Muse 等外部智能体浏览商品目录与完成下单，把交易入口的准入权收归自有体系。10/14 一边裁员一边推进 2200 亿美元 AI 建设；Strands Decider 2B 已开源。 10/11 被报正洽谈以约 70 亿美元收购实时视频与世界模型公司 Decart，此前估值近 40 亿美元。 10/15 TrendForce 上调九大云厂 2026 年资本开支至超 **9570 亿**美元；公司全年预算约 **2000—2200 亿**美元居四大云之首，并重申 2027—2028 年将继续部署上百万颗加速卡。 10/19 更新：2026 年资本支出指引由 2000 亿上调至 **2200 亿**美元，二季度 **531 亿**、同比 **+69.1%**。 10/20 更新：截至 6 月 30 日的十二个月自由现金流净流出约 **76 亿**美元，主要来自 AI 相关的不动产与设备采购；10/21 更新：计划 2027 年向德国投资超 **160 亿**欧元扩张云与算力基建；同期被曝买入数十亿美元系统但**尚无电力可开机**。 推出开源框架 **TorchNeuron** 公测版，PyTorch 代码无需改写即可在 Trainium 上运行；德国 **160 亿**欧元投资计划待电力落地。 10/26 更新：公司将于 **10/29** 美股盘后披露三季度业绩；首席执行官 10/24 称 AWS 面向大客户的 **2026** 年容量基本售罄、**2027** 年大部分已被预订，全年资本开支约 **2200 亿**美元，并提出推理成本需压缩到现有水平的十分之一。 10/27 更新：公司将于 **10/29** 披露三季度业绩；首席执行官称面向大客户的 **2026** 年容量基本售罄，全年资本开支约 **2200 亿**美元，并提出推理成本需压缩到现有水平的十分之一。盘后放榜，收入预期 2021 亿美元、云服务增速预期 38%；10/27 公开备忘录称词元用量是失真考核指标。11/19 更新：上市披露显示亚马逊持有 Anthropic 近 **15%**，为最大外部股东之一，云厂与模型厂绑定加深。 11/26 更新：截至 9 月底 12 个月自由现金流**净流出 424 亿$**，AWS 扩张持续消耗现金，欧洲央行称多数美云厂 FCF 已转负。 11/27 更新：黑五半日市收 254.24$、涨 4.01%，黑五线上交易额预计近 130 亿$；富达统计 Q3 四家云厂 FCF 合计 -250 亿$。 11/28 更新：Anthropic 11/27 收 91.88$、涨 10.98% 重返发行价；黑五线上消费预计创纪录 129 亿$。 11/30 更新：Anthropic 11/27 收 91.88$、+10.98% 重返发行价；12/15 最多 3.03 亿股解禁待观察。 12/1 更新：拟向 AWS 外客户销售 Trainium 整套系统、2027 下半年供货；推 Quick Docs/Sheets/Slides 三件套。 12/2 更新：可灵估值约 **180 亿$** 反超母公司，AI 视频业务被单独定价。 12/3 更新：美银科技超配 **37%→12%**、52% 预期削减 capex。 12/3 开源 **1.1T** MoE 代码模型 Ergo、可经 Bedrock 部署；AWS AI Factories 首次托管 Claude 本地运行。",
       "insight": "缺口全靠举债补足，提价与回租同时进行说明公司正在同时缓解利润率与资产负债表两端压力。",
       "color": "#ff9900",
       "prov": {
@@ -1329,7 +1329,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "**Q3 启动至多 950 亿$ 股权融资**，未来支出承诺升至 **8250 亿$**，首次由资本市场支撑 AI 基建。牵头八家联盟推开放智能体通信标准，同时 Muse 被亚马逊封禁浏览与下单；Muse Pages 扩展至长文档生成与协作；单季资本开支**311亿美元**、同比大幅抬升，全年指引**1300亿至1450亿美元**；9月底启动**企业平台**新业务支柱，由前数据库厂商首席执行官负责，把个人助理、编程助手与业务智能体打包出售。。10/7 旗下 Muse 登陆 iPad，扎克伯格牵头的 Biohub 联合投入 **18 亿美元**训练生物模型。；第三方数据称 Muse 上线一个多月累计下载超 **660 万**、日活于 10 月 5 日达 **218 万**，花旗估其 2030 年可贡献超 **270 亿美元**收入，其中约 **230 亿**来自交易、**45 亿**来自订阅；同期亚马逊等站点已开始阻止智能体浏览与下单。10/12 超级智能实验室发布首个前沿档模型 **Muse Wonder** 与 Wonder Full，基准对标 Fable 5.1 与 GPT-6 Astra，MemoryBench 超过 Fable、Opus 与 Astra，经 Meta Model API 计价**输入 4 美元、输出 20 美元**/百万 token；同期《华尔街日报》披露公司决定**暂缓向 Anthropic 提供算力**，算力自用优先，卖算力这条新收入曲线继续推迟验证。10/14 Muse 上线两周登顶美加 iOS 免费榜、下载超 340 万次；高盛测算其核心业务每兆瓦电力回报 2—3 倍。 10/12 发布的 Muse Wonder Full 在综合智能指数得 56 分，但开发者实测称弱于 Astra 与 Fable 5.1，质疑其为刷榜调优。 10/15 前沿档 Wonder Full 遭开发者实测质疑；同期公司在个人智能体入口上的先发优势被国内外厂商密集跟进，全年资本开支区间维持 **1250—1450 亿**美元。 10/19 更新：2026 年 capex 指引 **1300—1450 亿**美元（中值 1375 亿、同比 **+90.4%**），上半年裁员约 **8000** 岗位对冲算力支出。 10/20 更新：前沿档 **Wonder Full** 的基准争议未平，资源更多投向自有业务场景的智能体落地；10/21 更新：其 Prometheus 训练集群被曝改用对象存储承载大规模训练任务，训练存储架构选型出现变化。 详解俄亥俄吉瓦级超级集群 Prometheus：一期已建成并训练 Muse 模型，采用 GB200 NVL72，目标约 **100 万**块加速卡，有效吞吐超 **85%**。 10/23 更新：三季度资本开支含融资租赁本金偿付达 **349.1 亿**美元，全年 capex 指引下限由 1300 亿上调至 **1350 亿**、上限 1450 亿不变；董事会批准设立**无投票权 C 类普通股**，按一拆二派发、2027 年 1 月生效，用于融资、薪酬与收购同时保留创始人投票结构；Muse 上线约六周在美加超 **1000 万**人设置、约 **25%** 每日使用，超四分之一周活使用购物功能、平均购买金额超 **200 美元**，管理层称 2027 年其计算成本效率将提升**十倍以上**。 10/22 更新：新墨西哥州法官 10/21 裁定公司支付 **250 亿**美元民事罚款，源于十年前剑桥分析数据泄露，按单次违规上限计算索赔可达 **2195 亿**美元，罚金未缴清前按年息 **15%** 计息，公司称将上诉。 10/27 更新：公司 10/26 启动至多 **950 亿**美元股权融资，其中公开增发约 **350 亿**、市价发行计划至多 **600 亿**美元；未来支出承诺由 7 月的约 7000 亿升至 **8250 亿**美元，三家芯片供应商拟合计认购至多 **50 亿**美元。股权融资总规模上调至 975 亿美元，250 亿普通股获约 5 倍超额认购，两家芯片供应商分别认购 30 亿与 10 亿美元。 11/26 更新：Q3 负自由现金流 **21.2 亿$**、资本开支下限升至 1350 亿$；推超低价 Muse Ember，输入 0.10$/输出 0.50$ 每百万 Token。 11/27 更新：黑五半日市收 630$、涨 3.30%；富达统计 Q3 四家云厂 capex 2020 亿$、FCF -250 亿$。 11/28 更新：前沿模型测评碎片化，Muse 系列未入智能指数前五；11/27 黑五半日市涨超 3%。 11/30 更新：前沿测评分片领先，Muse 系列未入 AA 指数前五；应用层资本转向企业 Agent 与编程平台。 12/1 更新：字节开源 Seed Audio 1.5、30+ 语种配音，音频成多模态新入口；行业限速呼声升温。 12/2 更新：作弊率评测中头部闭源模型守规矩，部分开源模型提示注入脆弱。 12/3 更新：ChatGPT 破 **1 亿付费**、Dots 下放 20$ Plus 加码订阅。",
+      "viewpoint": "**Q3 启动至多 950 亿$ 股权融资**，未来支出承诺升至 **8250 亿$**，首次由资本市场支撑 AI 基建。牵头八家联盟推开放智能体通信标准，同时 Muse 被亚马逊封禁浏览与下单；Muse Pages 扩展至长文档生成与协作；单季资本开支**311亿美元**、同比大幅抬升，全年指引**1300亿至1450亿美元**；9月底启动**企业平台**新业务支柱，由前数据库厂商首席执行官负责，把个人助理、编程助手与业务智能体打包出售。。10/7 旗下 Muse 登陆 iPad，扎克伯格牵头的 Biohub 联合投入 **18 亿美元**训练生物模型。；第三方数据称 Muse 上线一个多月累计下载超 **660 万**、日活于 10 月 5 日达 **218 万**，花旗估其 2030 年可贡献超 **270 亿美元**收入，其中约 **230 亿**来自交易、**45 亿**来自订阅；同期亚马逊等站点已开始阻止智能体浏览与下单。10/12 超级智能实验室发布首个前沿档模型 **Muse Wonder** 与 Wonder Full，基准对标 Fable 5.1 与 GPT-6 Astra，MemoryBench 超过 Fable、Opus 与 Astra，经 Meta Model API 计价**输入 4 美元、输出 20 美元**/百万 token；同期《华尔街日报》披露公司决定**暂缓向 Anthropic 提供算力**，算力自用优先，卖算力这条新收入曲线继续推迟验证。10/14 Muse 上线两周登顶美加 iOS 免费榜、下载超 340 万次；高盛测算其核心业务每兆瓦电力回报 2—3 倍。 10/12 发布的 Muse Wonder Full 在综合智能指数得 56 分，但开发者实测称弱于 Astra 与 Fable 5.1，质疑其为刷榜调优。 10/15 前沿档 Wonder Full 遭开发者实测质疑；同期公司在个人智能体入口上的先发优势被国内外厂商密集跟进，全年资本开支区间维持 **1250—1450 亿**美元。 10/19 更新：2026 年 capex 指引 **1300—1450 亿**美元（中值 1375 亿、同比 **+90.4%**），上半年裁员约 **8000** 岗位对冲算力支出。 10/20 更新：前沿档 **Wonder Full** 的基准争议未平，资源更多投向自有业务场景的智能体落地；10/21 更新：其 Prometheus 训练集群被曝改用对象存储承载大规模训练任务，训练存储架构选型出现变化。 详解俄亥俄吉瓦级超级集群 Prometheus：一期已建成并训练 Muse 模型，采用 GB200 NVL72，目标约 **100 万**块加速卡，有效吞吐超 **85%**。 10/23 更新：三季度资本开支含融资租赁本金偿付达 **349.1 亿**美元，全年 capex 指引下限由 1300 亿上调至 **1350 亿**、上限 1450 亿不变；董事会批准设立**无投票权 C 类普通股**，按一拆二派发、2027 年 1 月生效，用于融资、薪酬与收购同时保留创始人投票结构；Muse 上线约六周在美加超 **1000 万**人设置、约 **25%** 每日使用，超四分之一周活使用购物功能、平均购买金额超 **200 美元**，管理层称 2027 年其计算成本效率将提升**十倍以上**。 10/22 更新：新墨西哥州法官 10/21 裁定公司支付 **250 亿**美元民事罚款，源于十年前剑桥分析数据泄露，按单次违规上限计算索赔可达 **2195 亿**美元，罚金未缴清前按年息 **15%** 计息，公司称将上诉。 10/27 更新：公司 10/26 启动至多 **950 亿**美元股权融资，其中公开增发约 **350 亿**、市价发行计划至多 **600 亿**美元；未来支出承诺由 7 月的约 7000 亿升至 **8250 亿**美元，三家芯片供应商拟合计认购至多 **50 亿**美元。股权融资总规模上调至 975 亿美元，250 亿普通股获约 5 倍超额认购，两家芯片供应商分别认购 30 亿与 10 亿美元。 11/26 更新：Q3 负自由现金流 **21.2 亿$**、资本开支下限升至 1350 亿$；推超低价 Muse Ember，输入 0.10$/输出 0.50$ 每百万 Token。 11/27 更新：黑五半日市收 630$、涨 3.30%；富达统计 Q3 四家云厂 capex 2020 亿$、FCF -250 亿$。 11/28 更新：前沿模型测评碎片化，Muse 系列未入智能指数前五；11/27 黑五半日市涨超 3%。 11/30 更新：前沿测评分片领先，Muse 系列未入 AA 指数前五；应用层资本转向企业 Agent 与编程平台。 12/1 更新：字节开源 Seed Audio 1.5、30+ 语种配音，音频成多模态新入口；行业限速呼声升温。 12/2 更新：作弊率评测中头部闭源模型守规矩，部分开源模型提示注入脆弱。 12/3 更新：ChatGPT 破 **1 亿付费**、Dots 下放 20$ Plus 加码订阅。 据媒体报道拟租 Crux AI 约 **375MW** 谷歌 TPU、为期五年，尚未获官方证实。",
       "insight": "没有云业务承载收入，广告仍是回收主力，C 类股是在不稀释控制权前提下为算力账本找资金的新通道。",
       "color": "#0866ff",
       "prov": {
@@ -1351,7 +1351,7 @@
       "inventory": "—",
       "shipments": "—",
       "shipmentsChg": "—",
-      "viewpoint": "**FY27Q1 云端收入 331.65 亿$、同比 +48%**，资本开支 **394 亿$** 低于预期、约 75% 投短周期资产，FCF **186 亿$** 为正。10/8 重点介绍 MXC 容器，为智能体提供限定文件与网络访问的受控隔离执行环境，OpenAI Codex 与 GitHub Copilot 已接入；季度收入**900亿美元**、同比**增18%**，智能云**393亿美元**、同比**增32%**，Azure **增43%**；剩余履约义务**6780亿美元**、同比**增84%**，其中与头部实验室相关的部分单季增加约**2000亿美元**；本季资本开支**410亿美元**、同比**增70%**，下季指引**500亿美元**。；10/9 在 Foundry 上线专用于结构化决策的 **Microsoft-Decision-1**，输入 **0.042 美元**/百万 token，36 项基准近 **15 万道**题准确率最高，即将登陆 OpenRouter；10/10 纳德拉发长文主张把先进模型当**潜在内部威胁**、须能由授权人员随时暂停或关闭，把智能的供给与控制权分开。10/14 10/12 发布第三代自研芯片 Maia 300，2027 部署、数吉瓦级，每兆瓦推理效率高 40%，本财年 capex 超 1750 亿美元。 10/14 监管文件披露单季新增数据中心租约超 1300 亿美元、未生效承诺 3291 亿美元，计划 2032 年扩至 38 吉瓦以上。 10/15 券商统计微软与另三家云及甲骨文的 AI 基建合同积压订单合计 **2.3 万亿**美元、约一半来自 OpenAI 与 Anthropic；公司 2026 年资本开支约 **1900 亿**美元。 10/19 更新：2026 自然年 capex 预期由约 1900 亿下调至 **1750 亿**美元，折旧年限由 15 年延至 **25 年**。 10/20 更新：商业剩余履约义务 **6780 亿**美元、同比 **+84%**，微软云收入 **593 亿**美元、同比 **+27%**，Azure **+43%**；10/21 更新：公司退出 Nscale 英国数据中心项目，此前已将 2026 自然年资本开支口径下调至约 **1750 亿**美元。 与英伟达合作四年打造的个人加速计算产品线已于 **10/16** 开售；资本开支口径调整仍在消化，订单储备 **6780 亿**美元、同比 **+84%**。 10/26 更新：公司将于 **10/28** 美股盘后披露 **FY27 Q1** 业绩，市场预期季度收入约 **906.5 亿**美元、同比 **+17%**；上季 Azure 增速 **+43%** 创四年最快，商业剩余履约义务 **6780 亿**美元。 10/27 更新：公司将于 **10/28** 披露 2027 财年一季度业绩，此前给出的收入指引为 **898.5 亿至 909.5 亿**美元、同比增 **16%—17%**；10/26 向约 **6 万**名员工开放自愿离职补偿，覆盖 Xbox、Windows 与 Copilot 等部门，数据中心与销售岗位不在其列。盘后披露 2027 财年一季度业绩，收入预期 905.93 亿美元、单季资本开支预计突破 500 亿美元，云增速预期 44%—45%。10/29 更新：首次以美元口径披露 **Azure 331.65 亿**美元、同比 **+48%**，高于 7 月给出的 **44%—45%** 指引与市场预期的约 **323 亿**；智能体与基础设施分部 **768 亿**美元、**+25%**，设备与消费者 **155 亿**美元、**-3%**；当季裁员 **4800 人**并推进最多 **6 万人**自愿买断，相关许可收入下滑归因于内存器件涨价与旧版系统停服。 FY27Q1 营收 **922.79 亿**美元、**+19%**，云端业务 **331.65 亿**美元、**+48%**；单季来自一家模型公司的相关收入约 **100 亿**美元、占营收近 **11%**，上一财年合计 **241 亿**美元；资本开支与融资租赁 **452 亿**美元低于预期、约 **75%** 投短周期资产；自由现金流 **186.3 亿**美元、**-27%**；下季指引 **960 亿至 971 亿**美元。11/19 更新：Ignite 推出**七款 MAI** 与 Maia 200，Code 2 以 **5% 价格**达 Opus 5.5 的 96% 质量，Cyber 2 Flash 单任务成本不足 2%。11/20 更新：Decision 1.1 路由模型正式 GA，同价速度翻倍、已有 **4000+** 客户用于路由与分类。11/23 更新：AI 负责人称模型已深度参与自我改进、递归自我改进是「危险能力」。11/24 更新：联合逾 **40 家机构**发起 AI 透明度倡议，Ignite 把智能体定位为「队友」。 11/25 Outlook/Teams/Copilot 全球宕机约 **24 小时**、启动 Code Red；纳德拉称落后数月模型也可用。 11/26 更新：五大云厂中**唯一维持正自由现金流**；微软 AI 首席支持前沿训练 perplexity 共同上限，Agent 365 新增预算政策与支出告警。 11/27 更新：富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF -250 亿$；高盛预计 2027 超大规模 AI capex 增 50% 至 1.2 万亿$。 11/28 更新：Copilot 可凭文字指令改企业云端文件引合规争议；放缓校招、全职员工一年减约 5000 人。 11/30 更新：据外媒 Substack 结束与微软收购谈判；应用层 Sierra 17.5 亿$、Lovable ARR 6 亿$ 显示企业 Agent 融资热。 12/1 更新：亚马逊 Quick 三件套对标 Office/Workspace，企业办公入口竞争加剧；OpenAI 提议给超级智能设上限。 12/2 更新：谷歌企业 API 份额下滑、Anthropic 占 55%；Codex 获浏览器与桌面控制。 12/3 更新：高盛测六巨头季度 capex **2330 亿$**、折旧仅 550 亿$。",
+      "viewpoint": "**FY27Q1 云端收入 331.65 亿$、同比 +48%**，资本开支 **394 亿$** 低于预期、约 75% 投短周期资产，FCF **186 亿$** 为正。10/8 重点介绍 MXC 容器，为智能体提供限定文件与网络访问的受控隔离执行环境，OpenAI Codex 与 GitHub Copilot 已接入；季度收入**900亿美元**、同比**增18%**，智能云**393亿美元**、同比**增32%**，Azure **增43%**；剩余履约义务**6780亿美元**、同比**增84%**，其中与头部实验室相关的部分单季增加约**2000亿美元**；本季资本开支**410亿美元**、同比**增70%**，下季指引**500亿美元**。；10/9 在 Foundry 上线专用于结构化决策的 **Microsoft-Decision-1**，输入 **0.042 美元**/百万 token，36 项基准近 **15 万道**题准确率最高，即将登陆 OpenRouter；10/10 纳德拉发长文主张把先进模型当**潜在内部威胁**、须能由授权人员随时暂停或关闭，把智能的供给与控制权分开。10/14 10/12 发布第三代自研芯片 Maia 300，2027 部署、数吉瓦级，每兆瓦推理效率高 40%，本财年 capex 超 1750 亿美元。 10/14 监管文件披露单季新增数据中心租约超 1300 亿美元、未生效承诺 3291 亿美元，计划 2032 年扩至 38 吉瓦以上。 10/15 券商统计微软与另三家云及甲骨文的 AI 基建合同积压订单合计 **2.3 万亿**美元、约一半来自 OpenAI 与 Anthropic；公司 2026 年资本开支约 **1900 亿**美元。 10/19 更新：2026 自然年 capex 预期由约 1900 亿下调至 **1750 亿**美元，折旧年限由 15 年延至 **25 年**。 10/20 更新：商业剩余履约义务 **6780 亿**美元、同比 **+84%**，微软云收入 **593 亿**美元、同比 **+27%**，Azure **+43%**；10/21 更新：公司退出 Nscale 英国数据中心项目，此前已将 2026 自然年资本开支口径下调至约 **1750 亿**美元。 与英伟达合作四年打造的个人加速计算产品线已于 **10/16** 开售；资本开支口径调整仍在消化，订单储备 **6780 亿**美元、同比 **+84%**。 10/26 更新：公司将于 **10/28** 美股盘后披露 **FY27 Q1** 业绩，市场预期季度收入约 **906.5 亿**美元、同比 **+17%**；上季 Azure 增速 **+43%** 创四年最快，商业剩余履约义务 **6780 亿**美元。 10/27 更新：公司将于 **10/28** 披露 2027 财年一季度业绩，此前给出的收入指引为 **898.5 亿至 909.5 亿**美元、同比增 **16%—17%**；10/26 向约 **6 万**名员工开放自愿离职补偿，覆盖 Xbox、Windows 与 Copilot 等部门，数据中心与销售岗位不在其列。盘后披露 2027 财年一季度业绩，收入预期 905.93 亿美元、单季资本开支预计突破 500 亿美元，云增速预期 44%—45%。10/29 更新：首次以美元口径披露 **Azure 331.65 亿**美元、同比 **+48%**，高于 7 月给出的 **44%—45%** 指引与市场预期的约 **323 亿**；智能体与基础设施分部 **768 亿**美元、**+25%**，设备与消费者 **155 亿**美元、**-3%**；当季裁员 **4800 人**并推进最多 **6 万人**自愿买断，相关许可收入下滑归因于内存器件涨价与旧版系统停服。 FY27Q1 营收 **922.79 亿**美元、**+19%**，云端业务 **331.65 亿**美元、**+48%**；单季来自一家模型公司的相关收入约 **100 亿**美元、占营收近 **11%**，上一财年合计 **241 亿**美元；资本开支与融资租赁 **452 亿**美元低于预期、约 **75%** 投短周期资产；自由现金流 **186.3 亿**美元、**-27%**；下季指引 **960 亿至 971 亿**美元。11/19 更新：Ignite 推出**七款 MAI** 与 Maia 200，Code 2 以 **5% 价格**达 Opus 5.5 的 96% 质量，Cyber 2 Flash 单任务成本不足 2%。11/20 更新：Decision 1.1 路由模型正式 GA，同价速度翻倍、已有 **4000+** 客户用于路由与分类。11/23 更新：AI 负责人称模型已深度参与自我改进、递归自我改进是「危险能力」。11/24 更新：联合逾 **40 家机构**发起 AI 透明度倡议，Ignite 把智能体定位为「队友」。 11/25 Outlook/Teams/Copilot 全球宕机约 **24 小时**、启动 Code Red；纳德拉称落后数月模型也可用。 11/26 更新：五大云厂中**唯一维持正自由现金流**；微软 AI 首席支持前沿训练 perplexity 共同上限，Agent 365 新增预算政策与支出告警。 11/27 更新：富达统计 Q3 四家云厂 capex 合计 2020 亿$、FCF -250 亿$；高盛预计 2027 超大规模 AI capex 增 50% 至 1.2 万亿$。 11/28 更新：Copilot 可凭文字指令改企业云端文件引合规争议；放缓校招、全职员工一年减约 5000 人。 11/30 更新：据外媒 Substack 结束与微软收购谈判；应用层 Sierra 17.5 亿$、Lovable ARR 6 亿$ 显示企业 Agent 融资热。 12/1 更新：亚马逊 Quick 三件套对标 Office/Workspace，企业办公入口竞争加剧；OpenAI 提议给超级智能设上限。 12/2 更新：谷歌企业 API 份额下滑、Anthropic 占 55%；Codex 获浏览器与桌面控制。 12/3 更新：高盛测六巨头季度 capex **2330 亿$**、折旧仅 550 亿$。 12/3 微软加入 NSA 后量子密码联合声明、承诺加速合规迁移。",
       "insight": "订单储备增速远快于收入确认，Copilot付费席位超3000万说明席位加用量的混合模式已跑通。",
       "prov": {
         "src": "官方披露(L1)·财报",
@@ -1382,7 +1382,7 @@
       }
     }
   ],
-  "marketView": "① **变现提速**：ChatGPT 付费破 **1 亿**、Dots 下放 20$ 档，免费流量转向订阅。\n② **需求证伪同现**：高盛称 Token 支出近 **6 周停滞**、美银超配 37%→12%。\n③ **国产规模跃升**：混元 Hy4 单日破 **100 万亿**、DeepSeek 官榜 111 万亿。",
+  "marketView": "① **安全叙事变现**：Anthropic 收 **121.04$** 创新高、市值 1.63 万亿$，NSA 后量子指引背书。\n② **capex 融资显性化**：标普测五年 **5.8 万亿$**、投资强度 206%，中金测 63% 靠外部融资。\n③ **智能体落地加速**：豆包 AI 同事进飞书、Claude 本地部署，Gemini 4 Live 首字 0.39 秒。",
   "market": {
     "type": "internet",
     "capex": {
@@ -1485,7 +1485,7 @@
           ]
         }
       ],
-      "note": "① 五大美国云厂 2026 capex 合计逼近 **6900 亿$**、较 2025 近翻倍，Oracle 556 亿（+162%）。\n② 11 月初集中发债约 **660 亿$**：微软 250 亿、Meta 150 亿、Oracle 100 亿、Alphabet 60 亿欧元。\n③ 苹果据报削减内部 AI 预算约 **1/3**，GPU 租赁融资趋紧，算力从抢卡转向利用率审计。\n④ 12/3 高盛称 Token 支出近 **6 周停滞**、2027 capex 下修约 10%；美银超配 37%→12%。"
+      "note": "① 五大美国云厂 2026 capex 合计逼近 **6900 亿$**、较 2025 近翻倍，Oracle 556 亿（+162%）。\n② 11 月初集中发债约 **660 亿$**：微软 250 亿、Meta 150 亿、Oracle 100 亿、Alphabet 60 亿欧元。\n③ 苹果据报削减内部 AI 预算约 **1/3**，GPU 租赁融资趋紧，算力从抢卡转向利用率审计。\n④ 12/3 标普测五大云厂五年 capex **5.8 万亿$**、投资强度 **206%**；中金测 2027 破万亿、63% 靠外融。"
     },
     "subs": {
       "headers": [
@@ -1507,7 +1507,7 @@
           "mau": 1200,
           "mom": "+13%",
           "trend": "↑↑",
-          "sub": "付费>5000万·企业250万·**10/29 订阅用户每月最高 500 美元接口额度**·周活 **12 亿**人·**Q3 营收破 100 亿$**、环比近五成·Q3 净亏 **109 亿$**·**11/13 私募融资 150 亿$、估值 1.25 万亿$**·**11 月融资占全月 83.5%**·**11/16 上线科学博客、Astra 助证物理定理**·**11/17 GPT-6.2 Astra/Sol 发布、输入价降 20%**·**11/18 推 Live Dictation 实时听写、取消 10 分钟上限**·**牵手费加罗报、600+ 记者内容进 ChatGPT**·**11/19 奥特曼称拟上市、英伟达已投 300 亿$**·**11/20 揭晓 Performance Factory**·**开放 GPT-Live-1.1 语音模型**·**11/20 反蒸馏防护、提取率 54%→0.2%**·**11/21 发布 GPT-6.2 系统提示模板**·**11/22 ChatGPT Spaces 向 Plus 开放、20 美元月费**·**11/24 据报与北约合作网络防御**·**11/23 GPT-6.2 Sol 进默认聊天、图片理解 71.7%**·**11/24 GPT-6 蛋白质设计、322 候选 35 个结合**·**11/25 与 Anthropic 被曝讨论停训**·**11/25 聊天与工作合并同一额度、12 月扩量**·**GPT-6.2 计费修正、Astra 快 40%**·**私密推理企业 API 测试**·**11/27 GPT-6.2 计费修正、Astra 额度快 40%**·**Chat/Work 合并额度灰度**·**11/27 加州反诉苹果窃密**·**Athena 语义数据平台曝光**·**Sierra 获 17.5 亿$ F 轮**·**12/1 停用图像旧版 API**·**Q3 收入首破 100 亿$**·**提议超级智能上限**·**年烧 450 亿$**·**2027 营收预期 1050 亿$**·**付费破 1 亿**·**Dots 下放 20$/月 Plus**"
+          "sub": "付费>5000万·企业250万·**10/29 订阅用户每月最高 500 美元接口额度**·周活 **12 亿**人·**Q3 营收破 100 亿$**、环比近五成·Q3 净亏 **109 亿$**·**11/13 私募融资 150 亿$、估值 1.25 万亿$**·**11 月融资占全月 83.5%**·**11/16 上线科学博客、Astra 助证物理定理**·**11/17 GPT-6.2 Astra/Sol 发布、输入价降 20%**·**11/18 推 Live Dictation 实时听写、取消 10 分钟上限**·**牵手费加罗报、600+ 记者内容进 ChatGPT**·**11/19 奥特曼称拟上市、英伟达已投 300 亿$**·**11/20 揭晓 Performance Factory**·**开放 GPT-Live-1.1 语音模型**·**11/20 反蒸馏防护、提取率 54%→0.2%**·**11/21 发布 GPT-6.2 系统提示模板**·**11/22 ChatGPT Spaces 向 Plus 开放、20 美元月费**·**11/24 据报与北约合作网络防御**·**11/23 GPT-6.2 Sol 进默认聊天、图片理解 71.7%**·**11/24 GPT-6 蛋白质设计、322 候选 35 个结合**·**11/25 与 Anthropic 被曝讨论停训**·**11/25 聊天与工作合并同一额度、12 月扩量**·**GPT-6.2 计费修正、Astra 快 40%**·**私密推理企业 API 测试**·**11/27 GPT-6.2 计费修正、Astra 额度快 40%**·**Chat/Work 合并额度灰度**·**11/27 加州反诉苹果窃密**·**Athena 语义数据平台曝光**·**Sierra 获 17.5 亿$ F 轮**·**12/1 停用图像旧版 API**·**Q3 收入首破 100 亿$**·**提议超级智能上限**·**年烧 450 亿$**·**2027 营收预期 1050 亿$**·**付费破 1 亿**·**Dots 下放 20$/月 Plus**·**12/3 付费破 1 亿、周活 12 亿**，Dots 扩至 Plus 与欧盟、联手 Salesforce"
         },
         {
           "rank": 2,
@@ -1527,7 +1527,7 @@
           "mau": 1000,
           "mom": "+11%",
           "trend": "↑↑",
-          "sub": "**10/28 搜索收入增速降至 12%**·**AI 模式广告扩至 10 国**·月活 **10 亿**人·**Gemini Carbon 正式 GA、Decision 1 答千题**·**11/18 Gemini 4 Neon 发布、编程指数 58.6 登顶**·**11/20 桌面版获电脑操作能力、可跨应用填表**·**搜索首页让位 Gemini、AI Mode 月活 10 亿**·**AI Mode 整合 Wallet/Drive、成服务总入口**·**11/24 Gemini 智能体优化量子算法、子程序降 290 倍**·**11/25 Gemini 4 Neon 刷新首日纪录**·**AI Mode 默认换 Hydrogen**·**Q3 云 307.09 亿$、+103%、利润率 36.2%**·**AA 智能指数 59 分居首、用户破 10 亿**·**11/27 修复 Chrome Gemini 内存、单页峰值 8.4GB**·**开源 TPU Sync、首 Token 延迟 -90%**·**编程指数 59 居首**·**Neon 单日用量创新高**·**Workspace MCP 2027/2 强制**·**Argon/Carbon 价格翻倍**·**四模型连发靠 RSI**·**企业 API 份额 21%→9%**·**移除 Argon/3.8 Flash**·**Live 首字 0.39 秒**·翻译 70+ 语种"
+          "sub": "**10/28 搜索收入增速降至 12%**·**AI 模式广告扩至 10 国**·月活 **10 亿**人·**Gemini Carbon 正式 GA、Decision 1 答千题**·**11/18 Gemini 4 Neon 发布、编程指数 58.6 登顶**·**11/20 桌面版获电脑操作能力、可跨应用填表**·**搜索首页让位 Gemini、AI Mode 月活 10 亿**·**AI Mode 整合 Wallet/Drive、成服务总入口**·**11/24 Gemini 智能体优化量子算法、子程序降 290 倍**·**11/25 Gemini 4 Neon 刷新首日纪录**·**AI Mode 默认换 Hydrogen**·**Q3 云 307.09 亿$、+103%、利润率 36.2%**·**AA 智能指数 59 分居首、用户破 10 亿**·**11/27 修复 Chrome Gemini 内存、单页峰值 8.4GB**·**开源 TPU Sync、首 Token 延迟 -90%**·**编程指数 59 居首**·**Neon 单日用量创新高**·**Workspace MCP 2027/2 强制**·**Argon/Carbon 价格翻倍**·**四模型连发靠 RSI**·**企业 API 份额 21%→9%**·**移除 Argon/3.8 Flash**·**Live 首字 0.39 秒**·翻译 70+ 语种·**12/3 Gemini 4 Live 发布**、首字 0.39 秒、Tau Voice 79.6%、70+ 语种"
         },
         {
           "rank": 4,
@@ -1537,7 +1537,7 @@
           "mau": 419,
           "mom": "+9.6%(季环比)",
           "trend": "↑↑",
-          "sub": "免费+增值·**9 月月活 4.19 亿、日活 1.81 亿**·双 11 内嵌直播间·**豆包工作日活破 800 万、企业 ARR 超 20 亿元**"
+          "sub": "免费+增值·**9 月月活 4.19 亿、日活 1.81 亿**·双 11 内嵌直播间·**豆包工作日活破 800 万、企业 ARR 超 20 亿元**·**12/3 豆包工作推 AI 同事**、飞书原生打通、团队智能体"
         },
         {
           "rank": 5,
@@ -1567,7 +1567,7 @@
           "mau": 123,
           "mom": "-15.2%(同比)",
           "trend": "↓",
-          "sub": "免费+API·**周调用 39.6 万亿居聚合平台首位**·**网络安全变体 10/29 上线**·**全家桶 API 化、缓存 0.003$/M**·**11/16 因算力不足限额免费用户、全家桶 API 开放**·**周榜 61.9 万亿居首、请求份额 31.8%**·**截至 11/18 周榜 62.1 万亿居首、请求份额 31.8%**·**截至 11/19 周榜 62.2 万亿第二、请求份额仍居首**·**二轮融资 1055 亿元、估值 6155 亿元、腾讯宁德各 9.5653%**·**截至 11/20 周榜 62.4 万亿重回第一**·**截至 11/22 周榜 78.7 万亿、份额 44.6%**·**截至 11/22 官方榜 65 万亿、份额 25.4%**·**截至 11/23 官榜 66.8 万亿居首**·**截至 11/24 官榜 70 万亿居首、+13%**·**第三方渠道价再降 80%**·**截至 11/25 官榜 73.7 万亿、+19% 居首**·**请求份额 25.4%**·**截至 11/26 官榜 77.2 万亿、+24% 居首**·**灰度消耗额度、缓存命中 1/50**·**截至 11/27 官榜 83.1 万亿、+33% 居首**·**请求份额 25.4%**·**官榜 90.6 万亿、+43% 居首**·**V4 Pro 安全评估公开**·**官榜 100 万亿破纪录**·**中国是美 11.9 倍**·**滚动7天 120.7 万亿**·**连续六周居首**·**官榜单周 111 万亿**·请求份额 29.5%"
+          "sub": "免费+API·**周调用 39.6 万亿居聚合平台首位**·**网络安全变体 10/29 上线**·**全家桶 API 化、缓存 0.003$/M**·**11/16 因算力不足限额免费用户、全家桶 API 开放**·**周榜 61.9 万亿居首、请求份额 31.8%**·**截至 11/18 周榜 62.1 万亿居首、请求份额 31.8%**·**截至 11/19 周榜 62.2 万亿第二、请求份额仍居首**·**二轮融资 1055 亿元、估值 6155 亿元、腾讯宁德各 9.5653%**·**截至 11/20 周榜 62.4 万亿重回第一**·**截至 11/22 周榜 78.7 万亿、份额 44.6%**·**截至 11/22 官方榜 65 万亿、份额 25.4%**·**截至 11/23 官榜 66.8 万亿居首**·**截至 11/24 官榜 70 万亿居首、+13%**·**第三方渠道价再降 80%**·**截至 11/25 官榜 73.7 万亿、+19% 居首**·**请求份额 25.4%**·**截至 11/26 官榜 77.2 万亿、+24% 居首**·**灰度消耗额度、缓存命中 1/50**·**截至 11/27 官榜 83.1 万亿、+33% 居首**·**请求份额 25.4%**·**官榜 90.6 万亿、+43% 居首**·**V4 Pro 安全评估公开**·**官榜 100 万亿破纪录**·**中国是美 11.9 倍**·**滚动7天 120.7 万亿**·**连续六周居首**·**官榜单周 111 万亿**·请求份额 29.5%·**12/3 周榜 123.34 万亿 Token 居首**（滚动 7 天口径）"
         },
         {
           "rank": 8,
@@ -1587,7 +1587,7 @@
           "mau": 245,
           "mom": "+2%",
           "trend": "↑",
-          "sub": "付费>百万·**11/10 发布 Fable 5.2/Mythos 5.2**·FrontierCode **49.1%** 居首·IPO 定价 **70–78 美元/股**·代码 ANT·年化 **810 亿$**·客户 **11900** 家·**10 月月访问 12.53 亿、环比 +24%**·**11/19 挂牌、募资最高 904 亿$**·**11/18 定价、预计高于 78$ 上限**·**11/18 定价 83$/股、11/19 挂牌 ANT**·**募资 904 亿$、估值 1.4 万亿$**·**前九月营收 332 亿$**·**11/19 挂牌首日收 97.17$、涨 17%、盘中破 2 万亿$**·**11/20 首日收官 97.17$、涨 17.1%、期权 11/23 挂牌**·**11/20 二日收 88.9$、跌 8.5%、绿鞋募资 935 亿$**·**数学家称合作证黎曼猜想、待核验**·**11/22 IPO 正式交割、合计募资 1195 亿$**·**11/23 EFS 企业数据自持密钥、Claude Ship 上线**·**11/23 Claude Ship 进代码审核、Plugins 统一入口**·**11/25 收 81.91$ 破发、五个交易日跌破 83$**·**11/25 CEO 斥意志让渡说法荒谬**·**11/25 收 82.79$、反弹 1.07%**·**七位联创套现约 19.6 亿$**·**MSCI 11/30 纳入**·**11/27 收 91.88$、涨 10.98% 重返发行价**·**API 用 Claude 重写为 Rust、CPU 降 70%**·**Fable 5.2 智能指数 65 居首**·**单任务 15.47$ 成本偏高**·**否认破坏工作、承认 0.03% 干预**·**英国议会追 METR**·**预训练推迟 6 周**·**11 月 ARR 或 891 亿$**·**作弊率 4.1%**·**企业 API 份额 55%**·**Q3 营收近 170 亿$**·调整后利润 26 亿$"
+          "sub": "付费>百万·**11/10 发布 Fable 5.2/Mythos 5.2**·FrontierCode **49.1%** 居首·IPO 定价 **70–78 美元/股**·代码 ANT·年化 **810 亿$**·客户 **11900** 家·**10 月月访问 12.53 亿、环比 +24%**·**11/19 挂牌、募资最高 904 亿$**·**11/18 定价、预计高于 78$ 上限**·**11/18 定价 83$/股、11/19 挂牌 ANT**·**募资 904 亿$、估值 1.4 万亿$**·**前九月营收 332 亿$**·**11/19 挂牌首日收 97.17$、涨 17%、盘中破 2 万亿$**·**11/20 首日收官 97.17$、涨 17.1%、期权 11/23 挂牌**·**11/20 二日收 88.9$、跌 8.5%、绿鞋募资 935 亿$**·**数学家称合作证黎曼猜想、待核验**·**11/22 IPO 正式交割、合计募资 1195 亿$**·**11/23 EFS 企业数据自持密钥、Claude Ship 上线**·**11/23 Claude Ship 进代码审核、Plugins 统一入口**·**11/25 收 81.91$ 破发、五个交易日跌破 83$**·**11/25 CEO 斥意志让渡说法荒谬**·**11/25 收 82.79$、反弹 1.07%**·**七位联创套现约 19.6 亿$**·**MSCI 11/30 纳入**·**11/27 收 91.88$、涨 10.98% 重返发行价**·**API 用 Claude 重写为 Rust、CPU 降 70%**·**Fable 5.2 智能指数 65 居首**·**单任务 15.47$ 成本偏高**·**否认破坏工作、承认 0.03% 干预**·**英国议会追 METR**·**预训练推迟 6 周**·**11 月 ARR 或 891 亿$**·**作弊率 4.1%**·**企业 API 份额 55%**·**Q3 营收近 170 亿$**·调整后利润 26 亿$·**12/3 收 121.04$ 创历史新高**、市值约 1.63 万亿$，加入后量子联合声明"
         },
         {
           "rank": 10,
@@ -1688,62 +1688,56 @@
       {
         "model": "DeepSeek V4.1 Flash 1017",
         "vendor": "deepseek",
-        "weeklyTokens": "111000",
-        "note": "**111 万亿**居首、+59%"
+        "weeklyTokens": "123340",
+        "note": "滚动 7 天 **123.34 万亿**居首"
       },
       {
         "model": "Hy4 flash",
         "vendor": "tencent",
-        "weeklyTokens": "20700",
-        "note": "**20.7 万亿**第二"
+        "weeklyTokens": "18660",
+        "note": "**18.66 万亿**第二"
       },
       {
-        "model": "DeepSeek V4.1 Flash",
-        "vendor": "deepseek",
-        "weeklyTokens": "13200",
-        "note": "**13.2 万亿**第三"
-      },
-      {
-        "model": "GLM 5.3 Flash",
+        "model": "GLM 5.3 Flash (batch)",
         "vendor": "z-ai",
-        "weeklyTokens": "11100",
-        "note": "**11.1 万亿**第四"
+        "weeklyTokens": "11070",
+        "note": "**11.07 万亿**第三"
+      },
+      {
+        "model": "Claude Opus 5.5 (batch)",
+        "vendor": "anthropic",
+        "weeklyTokens": "7320",
+        "note": "**7.32 万亿**第四"
       },
       {
         "model": "GPT-6 Luna",
         "vendor": "openai",
-        "weeklyTokens": "7190",
-        "note": "**7.19 万亿**第五"
-      },
-      {
-        "model": "Claude Opus 5.5",
-        "vendor": "anthropic",
-        "weeklyTokens": "7100",
-        "note": "**7.1 万亿**第六"
+        "weeklyTokens": "7240",
+        "note": "**7.24 万亿**第五"
       },
       {
         "model": "MiniMax M3.1 Flash",
         "vendor": "minimax",
-        "weeklyTokens": "4950",
-        "note": "**4.95 万亿**第七"
-      },
-      {
-        "model": "GLM 5.3",
-        "vendor": "z-ai",
-        "weeklyTokens": "4480",
-        "note": "**4.48 万亿**第八"
+        "weeklyTokens": "4900",
+        "note": "**4.9 万亿**第六"
       },
       {
         "model": "Kimi K3.1 Pro",
         "vendor": "moonshotai",
-        "weeklyTokens": "4370",
-        "note": "**4.37 万亿**第九"
+        "weeklyTokens": "4490",
+        "note": "**4.49 万亿**第七"
+      },
+      {
+        "model": "GLM 5.3",
+        "vendor": "z-ai",
+        "weeklyTokens": "4490",
+        "note": "**4.49 万亿**第八"
       },
       {
         "model": "Nemotron 3 Ultra (free)",
         "vendor": "nvidia",
-        "weeklyTokens": "4330",
-        "note": "**4.33 万亿**第十"
+        "weeklyTokens": "4410",
+        "note": "**4.41 万亿**第九"
       }
     ],
     "hfModels": [
@@ -2051,6 +2045,21 @@
         "model": "GLM-5.4 (智谱)",
         "downloads": "12/2 API 上线",
         "note": "Loop 架构、**同价升能力**"
+      },
+      {
+        "model": "Ergo 1.1T (Amazon)",
+        "downloads": "12/3 开源",
+        "note": "MoE 激活 550 亿、DeepSWE **74.2%**"
+      },
+      {
+        "model": "Gemini 4 Live (Google)",
+        "downloads": "12/3 发布",
+        "note": "首字 **0.39 秒**、Tau 79.6%"
+      },
+      {
+        "model": "Qwen-Audio-3.1-Live (Alibaba)",
+        "downloads": "12/3 发布",
+        "note": "全双工语音、实时听说并行"
       }
     ],
     "aiProductStats": [
@@ -2839,6 +2848,36 @@
         "metric": "美银 11 月",
         "value": "12%",
         "note": "由 37% 降、20 年最大单月降幅"
+      },
+      {
+        "name": "Anthropic 新高",
+        "metric": "12/3",
+        "value": "121.04$",
+        "note": "+8.28%、市值 1.63 万亿$"
+      },
+      {
+        "name": "标普五年 capex",
+        "metric": "12/3",
+        "value": "5.8 万亿$",
+        "note": "投资强度 206% 创 1980 年来新高"
+      },
+      {
+        "name": "中金 capex 预测",
+        "metric": "12/3",
+        "value": "7700 亿$",
+        "note": "2026 年、+86.4%"
+      },
+      {
+        "name": "OpenRouter 滚动榜",
+        "metric": "截至 12/3",
+        "value": "123.34 万亿",
+        "note": "DeepSeek 1017 居首、滚动 7 天"
+      },
+      {
+        "name": "中国智能榜",
+        "metric": "12/3",
+        "value": "47 分",
+        "note": "Kimi K3.1 Pro 居首、Artificial Analysis"
       }
     ]
   }
