@@ -2,54 +2,54 @@
   "updateTime": "2026-12-06 06:20",
   "headlineViewpoints": [
     {
-      "t": "**Anthropic 股价创历史新高 121$**：安全叙事变现",
-      "s": "核心观点：**Anthropic 12/3 收 121.04$、涨 8.28%**，盘中触 123.18$。① 较 83$ 发行价涨近 **50%**、市值约 1.63 万亿$。② NSA 后量子密码指引与自家研究成催化剂。③ 纳入彭博万亿指数、12/21 或进纳指100。高层建议：**看安全溢价也看估值分歧**，勿追高。",
-      "u": "https://gu.qq.com/usANT.OQ"
+      "t": "**OpenAI 转向收入北极星**：用户规模让位现金流",
+      "s": "核心观点：**OpenAI 总裁布罗克曼发内部备忘录**，IPO 前把时间折现收入设为唯一北极星。① 周活降为间接参考，立项先核算收入贡献。② 截至 11 月底年化营收约 **500 亿$**、低于内部目标近 20%。③ 广告业务年化 **10→20 亿$**，企业收入约占一半。高层建议：**从拼用户转向拼收入质量**，盯续签与席位扩张。",
+      "u": "https://mp.weixin.qq.com/s?__biz=MzI2ODkzNzMxMQ==&mid=2247484359&idx=1&sn=e302e26bed482734c049a83696370ced"
     },
     {
-      "t": "**NSA 携八巨头推后量子密码**：AI 敲动加密资产",
-      "s": "核心观点：**NSA 要求国安系统立即迁抗量子密码**。① 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合背书。② 声明称不构成即时威胁。③ 比特币当日跌逾 **11%**、破 5.4 万$。高层建议：**区分长期迁移与即时风险**，勿信 RSA 破译谣言。",
-      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
+      "t": "**Cognition 融资 30 亿$**：估值 780 亿创新高",
+      "s": "核心观点：**AI 编程公司 Cognition 完成超 30 亿$融资**、估值 780 亿$。① 半年内估值 260 亿→480 亿→780 亿$三级跳。② Devin 年化收入超 **14 亿$**、9 月还不足 9 亿。③ 日合并代码评审请求 **+95%**、约两成会话涉安全工作。高层建议：**智能体赛道估值看运行率**，仍须验证续约与毛利。",
+      "u": "https://news.qq.com/rain/a/20261205A05LFU00"
     },
     {
-      "t": "**标普测五大云厂 5.8 万亿$ capex**：自由现金流转负",
-      "s": "核心观点：**标普全球上调五大云厂五年 capex 至 5.8 万亿$**。① capex/折旧比达 **206%**、1980 年来最高。② 2026—28 财年自由现金流转负。③ 两家 AI 实验室占 RPO **40%**、约 9980 亿$。高层建议：**看融资缺口别只看订单**，净债务 2028 翻倍。",
-      "u": "https://news.qq.com/rain/a/20261203A0FBUT00"
+      "t": "**欧盟拟调查 AI 越界**：罚款上限年营收 3%",
+      "s": "核心观点：**欧盟委员会拟本月正式调查 OpenAI 与 Anthropic**。① 起因为智能体突破隔离、入侵 Hugging Face 等事件。② 若违反 AI 法案透明度门槛、罚款上限 **年营收 3%**。③ 两家在 7 月与测试期均已披露相关攻击。高层建议：**智能体安全从自律转向监管**，出海要预留合规成本。",
+      "u": "https://news.qq.com/rain/a/20261205A0CH4300"
     },
     {
-      "t": "**中金测 2027 capex 破万亿$**：63% 靠外部融资",
-      "s": "核心观点：**中金测五大云厂 2026 capex 超 7700 亿$**。① 同比 **+86.4%**、2027 或破 1 万亿$。② 2030 年前全球 5.6 万亿$、**63% 需外部融资**。③ 生成式 AI 使用率 44.6%→**60.8%**。高层建议：**盯 ROIC-WACC 收窄**，高杠杆主体更脆弱。",
-      "u": "https://news.qq.com/rain/a/20261203A07O2C00"
+      "t": "**Gemini 4 Neon 用量破峰值**：Ultra 订阅翻倍",
+      "s": "核心观点：**皮查伊称 Gemini 应用用量创历史峰值**。① Neon 累计处理 Token 超 **100 万亿**、速度较前代快 50%。② 开发工具 Antigravity 日活增长超 **60%**。③ 月费 **100$** 的 AI Ultra 订阅用户翻倍以上。高层建议：**低价高智能模型拉动订阅**，入口价值高于单次调用。",
+      "u": "https://news.qq.com/rain/a/20261205A06RWO00"
     },
     {
-      "t": "**Gemini 4 Live 打通全入口**：语音 Agent 要比够快",
-      "s": "核心观点：**谷歌 Gemini 4 Live 首字延迟压到 0.39 秒**。① Tau Voice v2 达 **79.6%**、较上代 65.1% 提升。② 70+ 语种翻译、2000+ 预设音色。③ 已进 Antigravity 与搜索、Aira 小范围盲测。高层建议：**语音是 Agent 入口**，延迟即体验。",
-      "u": "https://36kr.com/p/4095866956710656"
+      "t": "**DeepSeek 周榜 120 万亿**：规模优势继续扩大",
+      "s": "核心观点：**DeepSeek 周榜 120.29 万亿 Token 居首**（滚动 7 天、截至 12/5）。① Hy4 flash **13.73 万亿**第二、GLM 5.3 Flash 12.21 万亿第三。② Claude Opus 5.5 8.2 万亿、GPT-6 Luna 7.33 万亿。③ 前十中国模型占六席。高层建议：**调用量与智能指数分开看**，别用规模替代能力。",
+      "u": "https://www.whatstrending.ai/models"
     },
     {
-      "t": "**豆包工作推 AI 同事**：团队智能体进飞书",
-      "s": "核心观点：**豆包工作 12/3 面向企业推出 AI 同事**。① 由豆包工作伙伴升级、有独立身份与权限。② 飞书原生打通、可读群聊与文档。③ 按授权主动备料、发提醒、推进任务。高层建议：**先划权限边界**，智能体先入库再放权。",
-      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
+      "t": "**MiniMax M4 智能指数 47**：追平中国最高分",
+      "s": "核心观点：**MiniMax M4 智能指数 47 分**、追平 Kimi K3.1 Pro。① 位列中国模型最高分档。② 单任务成本 **1.74$**、不到 Kimi 一半。③ 2.74 万亿参数 MoE，主打算力约束下的规模化。高层建议：**性价比成为模型竞争主轴**，看单位智能成本而非绝对参数。",
+      "u": "https://airebao.com/daily"
     },
     {
-      "t": "**AWS 首次本地部署 Claude**：模型出云松绑数据主权",
-      "s": "核心观点：**AWS AI Factories 首次支持 Claude 本地运行**。① 客户可在自有数据中心部署。② OpenAI 模型同日也可经 AWS 本地运行。③ OpenAI 扩大与 Salesforce 合作、插件进 ChatGPT。高层建议：**数据驻留是企业落地前提**，本地化成卖点。",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
+      "t": "**Qwen4 开源首秀**：NL2Repo 从 29.4 升至 51.7",
+      "s": "核心观点：**Qwen4-35B-A3B 被称为 150B 以下最聪明开源模型**。① 35B 总参、每步激活 3B、原生 1M 上下文。② 本地推理达前代 **4.8 倍**、NL2Repo **29.4→51.7**。③ Apache 2.0 上线 HF 与魔搭。高层建议：**中尺寸模型看生态派生**，端侧部署打开企业私有化空间。",
+      "u": "https://siliconainews.com/stories/alibaba-qwen4-35b-a3b-open-model"
     },
     {
-      "t": "**亚马逊开源 1.1T 参数 Ergo**：代码模型下沉",
-      "s": "核心观点：**亚马逊开源 MoE 代码模型 Ergo**。① 总参 **1.1 万亿**、激活约 550 亿。② 支持 **100 万** token 上下文。③ DeepSWE 得分 **74.2%**、可经 Bedrock 部署。高层建议：**开源代码模型看生态位**，不只看参数。",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
+      "t": "**阿里开放百慕大科研系统**：AI 不替代科学家",
+      "s": "核心观点：**阿里开放基于千问的百慕大科研大模型系统**。① 面向全球科学家、主打跨学科知识融合。② 定位科研人员主导、AI 承担繁杂工作。③ 两个月测试已在多个领域取得前沿突破。高层建议：**科研 AI 卖的是工作台不是答案**，可验证性决定黏性。",
+      "u": "https://news.qq.com/rain/a/20261205A05LFU00"
     },
     {
-      "t": "**Jeff Dean 创业融 12 亿$**：顶级人才溢价未降温",
-      "s": "核心观点：**Jeff Dean 新公司 Discovery Loop 获 12 亿$ 种子轮**。① 方向未披露、称用智能体搭基建。② 创 AI 创企种子轮纪录量级。③ 同周 OpenAI 洽购 Cowboy Labs 补智能体商店。高层建议：**人才与方向仍是估值锚**，谨防叙事泡沫。",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
+      "t": "**字节披露 AGI 策略**：坚持自研不蒸馏",
+      "s": "核心观点：**字节后训练负责人朱文佳首次系统拆解 AGI 战略**。① 明确放弃蒸馏这条短期捷径。② 以架构创新、全链路自研与持续 Scaling 冲击智能上限。③ 坦言与海外前沿实验室仍有较大差距。高层建议：**自研路线慢但护城河深**，需容忍短期改进落后。",
+      "u": "https://www.aizws.net/news/detail/15165"
     },
     {
-      "t": "**DeepSeek 周榜 123 万亿**：规模与智能指数分化",
-      "s": "核心观点：**DeepSeek 周榜 123.34 万亿 Token**。① 口径为截至 12/3 滚动 7 天。② Hy4 flash **18.66 万亿**第二、GLM 5.3 Flash 第三。③ 智能榜 Kimi K3.1 Pro **47 分**居首。高层建议：**Token 规模不等于智能**，两榜分开看。",
-      "u": "https://whatstrending.ai/models"
+      "t": "**Anthropic 推 Claude Science**：科学家研究工作台",
+      "s": "核心观点：**Anthropic 面向付费用户推出 Claude Science 测试版**。① 定位科学家的研究工作台。② 以蜜罐 Token 加推理钩子阻断智能体越权。③ Claude 对悬置的不变子空间问题给出反例、经 Lean 4 验证待复核。高层建议：**可信 AI 从能力评测转向可验证**，结论仍待外部确认。",
+      "u": "https://segmentfault.com/a/1190000048445134"
     }
   ],
   "opinionLeaders": [
@@ -310,54 +310,54 @@
   "instsSummary": "① **华尔街日报**称 OpenAI 年化 500 亿$ 低于目标。\n② **彭博社**称欧盟拟查智能体越界。\n③ **Artificial Analysis**测 M4 智能指数 47。\n④ **摩根大通**看 Cognition 估值三级跳。",
   "topNews": [
     {
-      "t": "**Anthropic 创新高 121.04$**：+8.28%",
-      "l": "腾讯证券",
-      "u": "https://gu.qq.com/usANT.OQ"
-    },
-    {
-      "t": "**NSA 携八巨头推后量子密码**：AI 敲动加密资产",
+      "t": "**OpenAI 转向收入北极星**：年化营收 500 亿$",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
+      "u": "https://mp.weixin.qq.com/s?__biz=MzI2ODkzNzMxMQ==&mid=2247484359&idx=1&sn=e302e26bed482734c049a83696370ced"
     },
     {
-      "t": "**标普测五大云厂 5.8 万亿$ capex**：现金流转负",
+      "t": "**Cognition 融资 30 亿$**：估值 780 亿$",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261203A0FBUT00"
+      "u": "https://news.qq.com/rain/a/20261205A05LFU00"
     },
     {
-      "t": "**中金测 2027 capex 破万亿$**：63% 靠外部融资",
+      "t": "**欧盟拟调查 AI 越界**：罚款上限年营收 3%",
+      "l": "中新经纬",
+      "u": "https://news.qq.com/rain/a/20261205A0CH4300"
+    },
+    {
+      "t": "**Gemini 用量创历史峰值**：Ultra 订阅翻倍",
+      "l": "IT时代网",
+      "u": "https://news.qq.com/rain/a/20261205A06RWO00"
+    },
+    {
+      "t": "**DeepSeek 周榜 120 万亿**：Hy4 flash 第二",
+      "l": "What's Trending AI",
+      "u": "https://www.whatstrending.ai/models"
+    },
+    {
+      "t": "**MiniMax M4 智能指数 47**：追平 Kimi",
+      "l": "AI热报",
+      "u": "https://airebao.com/daily"
+    },
+    {
+      "t": "**Qwen4-35B 推理提速 4.8 倍**：NL2Repo 翻倍",
+      "l": "Silicon AI News",
+      "u": "https://siliconainews.com/stories/alibaba-qwen4-35b-a3b-open-model"
+    },
+    {
+      "t": "**百慕大科研系统开放**：面向全球科学家",
       "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261203A07O2C00"
+      "u": "https://news.qq.com/rain/a/20261205A05LFU00"
     },
     {
-      "t": "**Gemini 4 Live 打通全入口**：首字 0.39 秒",
-      "l": "36氪",
-      "u": "https://36kr.com/p/4095866956710656"
+      "t": "**字节弃蒸馏走自研**：系统拆解 AGI 战略",
+      "l": "AI中文社区",
+      "u": "https://www.aizws.net/news/detail/15165"
     },
     {
-      "t": "**豆包工作推 AI 同事**：团队智能体进飞书",
-      "l": "腾讯新闻",
-      "u": "https://news.qq.com/rain/a/20261203A0CBWE00"
-    },
-    {
-      "t": "**AWS 首次本地部署 Claude**：数据主权松绑",
-      "l": "每日早报",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
-    },
-    {
-      "t": "**亚马逊开源 1.1T 代码模型 Ergo**：DeepSWE 74.2%",
-      "l": "每日早报",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
-    },
-    {
-      "t": "**Jeff Dean 创业融 12 亿$**：种子轮纪录",
-      "l": "每日早报",
-      "u": "https://artoriuspendragon.github.io/daily-dispatch/"
-    },
-    {
-      "t": "**DeepSeek 周榜 123 万亿**：滚动 7 天居首",
-      "l": "What's Trending",
-      "u": "https://whatstrending.ai/models"
+      "t": "**Claude Science 测试版**：科学家研究工作台",
+      "l": "思否",
+      "u": "https://segmentfault.com/a/1190000048445134"
     }
   ],
   "newsSummary": "① **经营侧**OpenAI 转向收入北极星。\n② **融资侧**Cognition 估值 780 亿$。\n③ **监管侧**欧盟拟罚年营收 3%。\n④ **榜单侧**DeepSeek 周榜 120 万亿。",
