@@ -177,6 +177,62 @@ for (const mod of MODS) {
 }
 log(t4Diverged.length === 0, `T4 全模块收敛到 canonical \`market\`${t4Diverged.length ? " 分歧:" + t4Diverged.join("; ") : ""}`, t4Diverged.length ? "warn" : "ok");
 
+/* ---------- 5.7 意见领袖观点（opinionLeaders）7 天有效期与版面精简 · 2026-12-15 新增 ----------
+   全部为 warn 级：不阻断部署，但每次自动化运行都会把违规数打印出来，形成防回归压力。
+   规则：每条 item 必须带 d（原始发布日 M/D）；>7 天应删；detail ≤120 字；hl ≤30 字；
+        人物 ≤8、每人 ≤2、合计 ≤16；禁止 ⑪ 及以上逐日编号堆叠。 */
+console.log("\n[意见领袖观点 7 天有效期与精简] 目标：人物≤8 / 每人≤2 / 合计≤16 / detail≤120字 / hl≤30字 / 无>7天条目");
+const OL_CAPS = { persons: 8, perPerson: 2, total: 16, detail: 120, hl: 30, days: 7 };
+const NOW = new Date();
+function parseMD(s) {
+  const m = String(s == null ? "" : s).trim().match(/^(\d{1,2})[\/\-月](\d{1,2})/);
+  if (!m) return null;
+  const mo = +m[1], da = +m[2];
+  if (mo < 1 || mo > 12 || da < 1 || da > 31) return null;
+  let y = NOW.getFullYear();
+  let dt = new Date(y, mo - 1, da);
+  if (dt > NOW) dt = new Date(y - 1, mo - 1, da); // 跨年兜底
+  return dt;
+}
+for (const mod of MODS) {
+  const ol = (D[mod] || {}).opinionLeaders || [];
+  let items = 0, noDate = 0, stale = 0, longDetail = 0, longHl = 0, noLink = 0, flowNo = 0, overPer = 0;
+  let maxDetail = 0, maxHl = 0, oldest = "";
+  for (const p of ol) {
+    const its = (p && p.items) || [];
+    if (its.length > OL_CAPS.perPerson) overPer++;
+    for (const it of its) {
+      items++;
+      const det = String((it && it.detail) || "");
+      const hl = String((it && it.hl) || "");
+      if (det.length > maxDetail) maxDetail = det.length;
+      if (hl.length > maxHl) maxHl = hl.length;
+      if (det.length > OL_CAPS.detail) longDetail++;
+      if (hl.length > OL_CAPS.hl) longHl++;
+      if (/[⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚㉛㉜㉝㉞㉟㊱㊲㊳㊴㊵㊶㊷㊸㊹㊺㊻㊼㊽㊾㊿]/.test(det + hl)) flowNo++;
+      if (!it || !/^https?:\/\//.test(it.u || "")) noLink++;
+      const dt = parseMD(it && it.d);
+      if (!dt) { noDate++; continue; }
+      const age = Math.floor((NOW - dt) / 86400000);
+      if (age > OL_CAPS.days) stale++;
+      const md = (dt.getMonth() + 1) + "/" + dt.getDate();
+      if (!oldest || age > Math.floor((NOW - parseMD(oldest)) / 86400000)) oldest = md;
+    }
+  }
+  const bad = [];
+  if (ol.length > OL_CAPS.persons) bad.push(`人物${ol.length}>${OL_CAPS.persons}`);
+  if (overPer) bad.push(`超2条的人物${overPer}位`);
+  if (items > OL_CAPS.total) bad.push(`条目${items}>${OL_CAPS.total}`);
+  if (noDate) bad.push(`缺d字段${noDate}条`);
+  if (stale) bad.push(`>7天${stale}条`);
+  if (longDetail) bad.push(`detail>120字${longDetail}条`);
+  if (longHl) bad.push(`hl>30字${longHl}条`);
+  if (flowNo) bad.push(`⑪+流水编号${flowNo}条`);
+  if (noLink) bad.push(`缺链接${noLink}条`);
+  console.log(`  ${mod.padEnd(9)} 人物${ol.length} 条目${items} 最长detail ${maxDetail}字 最长hl ${maxHl}字 最老 ${oldest || "—"}`);
+  log(bad.length === 0, `${mod} 意见领袖合规${bad.length ? " 待治理:" + bad.join("; ") : " ✓"}`, bad.length ? "warn" : "ok");
+}
+
 /* ---------- 6. `};` 防回归：DATA 对象内不得内嵌语句终结符 ---------- */
 if (dataMode === "data") {
   console.log("[`};` 防回归] data 模式：DATA 已外置为 data/*.json（JSON 天然无内联 `};` 截断风险），跳过此检查");
