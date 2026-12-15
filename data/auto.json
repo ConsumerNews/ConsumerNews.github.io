@@ -1477,6 +1477,64 @@
             "color": "#9ca3af"
           }
         ]
+      },
+      {
+        "type": "bar",
+        "title": "10月车型热销榜 Top10（交强险上险 · 辆）",
+        "note": "2026年10月 · 广发乘用车交强险数据库000015",
+        "unit": "辆",
+        "items": [
+          {
+            "label": "星愿(吉利)",
+            "value": 49710,
+            "color": "#1428a0"
+          },
+          {
+            "label": "比亚迪元UP",
+            "value": 27338,
+            "color": "#c7000b"
+          },
+          {
+            "label": "零跑A10",
+            "value": 25643,
+            "color": "#7c3aed"
+          },
+          {
+            "label": "澎程N70",
+            "value": 23653,
+            "color": "#b3001b"
+          },
+          {
+            "label": "宏光MINIEV(五菱)",
+            "value": 23350,
+            "color": "#d4271a"
+          },
+          {
+            "label": "五菱缤果",
+            "value": 23055,
+            "color": "#d4271a"
+          },
+          {
+            "label": "钛7(比亚迪)",
+            "value": 22222,
+            "color": "#c7000b"
+          },
+          {
+            "label": "启源Q05(长安)",
+            "value": 19494,
+            "color": "#003f8e"
+          },
+          {
+            "label": "比亚迪海狮06",
+            "value": 17966,
+            "color": "#c7000b"
+          },
+          {
+            "label": "比亚迪海狮05",
+            "value": 17672,
+            "color": "#c7000b"
+          }
+        ]
       }
     ]
   },
