@@ -82,6 +82,8 @@ a:hover { text-decoration:underline; }
 /* Section titles */
 .section-title { font-size:20px; font-weight:800; color:#1f2937; margin:8px 0 16px; padding-left:14px; border-left:4px solid var(--accent); display:flex; align-items:center; gap:8px; }
 .section-title .en { font-size:11px; color:#9ca3af; font-weight:400; }
+.section-title .asof { margin-left:auto; font-size:11px; color:#6b7280; font-weight:600; background:#f3f4f6; border-radius:10px; padding:2px 9px; white-space:nowrap; }
+.section-title .asof b { color:var(--accent); font-weight:800; }
 .card { background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:18px 20px; margin-bottom:18px; box-shadow:0 2px 8px rgba(0,0,0,.03); }
 .muted { color:#6b7280; font-size:12px; }
 .hl { color:var(--accent); font-weight:700; }
@@ -1234,10 +1236,11 @@ function mkChart(id,opt){ if(!window.echarts) return; if(charts[id]){try{charts[
 function renderTab3(){
   const c = el('t3');
   let html = '';
+  const asof = cur.earningsAsOf ? '<span class="asof">数据截至 <b>'+esc(cur.earningsAsOf)+'</b> · 仅列未发生日程</span>' : '';
   if(cur.earningsCalendar && cur.earningsCalendar.length)
-    html += '<div class="card"><div class="section-title">本周财报日历 <span class="en">Earnings Calendar</span></div><div id="earn-cal"></div></div>';
+    html += '<div class="card"><div class="section-title">本月及未来财报日历 <span class="en">Earnings Calendar</span>'+asof+'</div><div id="earn-cal"></div></div>';
   if(cur.earnSnap)
-    html += '<div class="card"><div class="section-title">本日财报速递 <span class="en">Earnings Snapshot</span></div><div id="earn-snap"></div></div>';
+    html += '<div class="card"><div class="section-title">最新一期财报速递 <span class="en">Earnings Snapshot · 最新已披露季度</span>'+(cur.earningsAsOf?'<span class="asof">数据截至 <b>'+esc(cur.earningsAsOf)+'</b></span>':'')+'</div><div id="earn-snap"></div></div>';
   if(cur.earnings && cur.earnings.length)
     html += '<div class="section-title">按公司维度财报分析 <span class="en">By Company</span></div><div id="earn-block"></div>';
   c.innerHTML = html;
